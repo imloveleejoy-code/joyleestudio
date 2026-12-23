@@ -1,0 +1,59 @@
+{
+  "site_url": "https://imloveleejoy-code.github.io/joyleestudio/",
+  "site_name": "Joyleestudio Journal",
+  "author": "Joy — Joyleestudio",
+  "description": "Build-in-public engineering notes from Joyleestudio — deterministic MCP servers, agent skills and digital assets at a $0 bootstrap budget.",
+  "posts": [
+    {
+      "index": "001",
+      "slug": "pricing-metadata-sse-bug",
+      "title": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI",
+      "card_title": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI",
+      "tag": "Debugging",
+      "date": "2026-12-22",
+      "published": "2026-12-22T09:00:00-10:00",
+      "read_time": 5,
+      "word_count": 1039,
+      "excerpt": "Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: \"metadata\" contains \"data:\", and the CI took it for a Server-Sent Event.",
+      "deck": "A pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200 and passing its own tests. The bug was hiding inside one English word.",
+      "keywords": "MCP, awesome-remote-mcp-servers, SSE detection, JSON-RPC, CI debugging, HTTP 200, MCP directory, pull request",
+      "meta_short": "PR #9827–#9829",
+      "seo_title": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI — Joyleestudio",
+      "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html"
+    },
+    {
+      "index": "002",
+      "slug": "ten-deterministic-mcps-zero-dollars",
+      "title": "Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn't",
+      "card_title": "Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn't",
+      "tag": "Build in public",
+      "date": "2026-12-22",
+      "published": "2026-12-22T08:30:00-10:00",
+      "read_time": 6,
+      "word_count": 1344,
+      "excerpt": "Ten live MCP servers in two days, 10/10 active on the Official MCP Registry and 10/10 healthy on Glama with TDQS grade A — plus 50-second cold starts, a free tier that caps at five listings, and the paid directories we skipped.",
+      "deck": "Ten live MCP servers in two days, 10/10 active on the Official MCP Registry and 10/10 healthy on Glama with TDQS grade A — and a $0 bill. Here is what worked, what didn't, and the numbers we won't dress up.",
+      "keywords": "MCP servers, Official MCP Registry, Glama TDQS, Render Free, Apify Store, MCPize, deterministic tools, indie build, $0 bootstrap",
+      "meta_short": "10 / 100 tools",
+      "seo_title": "Shipping 10 Deterministic MCP Servers at $0 — Joyleestudio",
+      "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html"
+    },
+    {
+      "index": "003",
+      "slug": "posters-vs-agent-seo",
+      "title": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO (llms.txt, SKILL.md & .well-known/mcp.json)",
+      "card_title": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO",
+      "tag": "Agent SEO",
+      "date": "2026-12-22",
+      "published": "2026-12-22T08:00:00-10:00",
+      "read_time": 6,
+      "word_count": 1194,
+      "excerpt": "We made three museum-grade receipt posters, then asked whether they could actually bring customers. The answer was to write for the reader without eyes: llms.txt, SKILL.md and .well-known/mcp.json.",
+      "deck": "We made three museum-grade receipt posters. Then we asked whether they could actually bring customers — and pivoted to the reader without eyes.",
+      "keywords": "Agent SEO, GEO, llms.txt, SKILL.md, .well-known/mcp.json, JSON-LD, AI agents, The Receipt Museum, posters, indie marketing",
+      "meta_short": "The Receipt Museum",
+      "seo_title": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO — Joyleestudio",
+      "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html"
+    }
+  ]
+}
