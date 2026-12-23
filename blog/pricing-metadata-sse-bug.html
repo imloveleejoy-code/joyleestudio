@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The One-Word Bug That Fooled a 6,400-Star MCP Directory CI — Joyleestudio</title>
+  <meta name="description" content="A pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200 and passing its own tests. The bug was hiding inside one English word.">
+  <meta name="keywords" content="MCP, awesome-remote-mcp-servers, SSE detection, JSON-RPC, CI debugging, HTTP 200, MCP directory, pull request">
+  <meta name="author" content="Joy — Joyleestudio">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090B">
+  <link rel="canonical" href="https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Joyleestudio">
+  <meta property="og:title" content="The One-Word Bug That Fooled a 6,400-Star MCP Directory CI">
+  <meta property="og:description" content="Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: &quot;metadata&quot; contains &quot;data:&quot;, and the CI took it for a Server-Sent Event.">
+  <meta property="og:url" content="https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html">
+  <meta property="og:image" content="https://imloveleejoy-code.github.io/joyleestudio/assets/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Joyleestudio Journal — Debugging">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-22T09:00:00-10:00">
+  <meta property="article:modified_time" content="2026-12-22T09:00:00-10:00">
+  <meta property="article:author" content="Joy — Joyleestudio">
+  <meta property="article:section" content="Debugging">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The One-Word Bug That Fooled a 6,400-Star MCP Directory CI">
+  <meta name="twitter:description" content="Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: &quot;metadata&quot; contains &quot;data:&quot;, and the CI took it for a Server-Sent Event.">
+  <meta name="twitter:image" content="https://imloveleejoy-code.github.io/joyleestudio/assets/brand/og-image.png">
+
+  <link rel="icon" href="../assets/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Joyleestudio Journal — RSS" href="../rss.xml">
+
+  <link rel="preload" href="../assets/fonts/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="../assets/fonts/jetbrains-mono-500.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../assets/css/studio.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html#post",
+      "headline": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI",
+      "description": "A pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200 and passing its own tests. The bug was hiding inside one English word.",
+      "abstract": "Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: \"metadata\" contains \"data:\", and the CI took it for a Server-Sent Event.",
+      "datePublished": "2026-12-22T09:00:00-10:00",
+      "dateModified": "2026-12-22T09:00:00-10:00",
+      "inLanguage": "en",
+      "wordCount": 1039,
+      "timeRequired": "PT5M",
+      "keywords": "MCP, awesome-remote-mcp-servers, SSE detection, JSON-RPC, CI debugging, HTTP 200, MCP directory, pull request",
+      "articleSection": "Debugging",
+      "image": "https://imloveleejoy-code.github.io/joyleestudio/assets/brand/og-image.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#joy",
+        "name": "Joy",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization",
+        "name": "Joyleestudio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://imloveleejoy-code.github.io/joyleestudio/assets/brand/icon-studio-emblem-256.webp"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#journal",
+        "name": "Joyleestudio Journal",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/"
+      },
+      "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Joyleestudio",
+          "item": "https://imloveleejoy-code.github.io/joyleestudio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Journal",
+          "item": "https://imloveleejoy-code.github.io/joyleestudio/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI",
+          "item": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="wordmark" href="../" aria-label="Joyleestudio — home">
+        <img src="../assets/brand/icon-studio-emblem-256.webp" alt="" width="28" height="28">
+        <span class="wm-name">Joyleestudio</span>
+        <span class="wm-tag">STUDIO</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../#vitrine">Vitrine</a>
+        <a href="../#tools">Tools</a>
+        <a href="../#downloads">Downloads</a>
+        <a href="../#store">Store</a>
+        <a href="./" aria-current="page">Journal</a>
+        <a href="../#studio">Studio</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn--ghost btn--sm" href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener">Tool Hub <span class="ar" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="header-progress" data-progress aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="article-head">
+        <div class="gridlines" aria-hidden="true"></div>
+        <div class="wrap">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="../">Joyleestudio</a><span class="sep">/</span><a href="./">Journal</a><span class="sep">/</span><span>Debugging</span>
+          </nav>
+          <h1>The One-Word Bug That Fooled a 6,400-Star MCP Directory CI</h1>
+          <p class="article-deck">A pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200 and passing its own tests. The bug was hiding inside one English word.</p>
+          <div class="article-meta">
+            <span class="who"><img src="../assets/brand/logo-master-frosted-lilac-256.png" alt="" width="28" height="28"> Joy · Joyleestudio</span>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <time class="mono" datetime="2026-12-22">2026-12-22</time>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <span class="mono">5 min read</span>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <span class="tag is-lilac">Debugging</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="article-body prose">
+<p>On 2026-12-22 we opened three pull requests to <a href="https://github.com/punkpeye/awesome-remote-mcp-servers" target="_blank" rel="noopener">punkpeye/awesome-remote-mcp-servers</a> — a community directory of remote MCP servers with more than 6,400 GitHub stars. Each PR added three lines and removed none: one for Invoice &amp; Receipt QA (<a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9827" target="_blank" rel="noopener">#9827</a>), one for CS &amp; Review Safety QA (<a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9828" target="_blank" rel="noopener">#9828</a>) and one for Web SEO, OG &amp; WCAG Audit (<a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9829" target="_blank" rel="noopener">#9829</a>).</p>
+
+<p>All three endpoints were live. All three tests suites were green. And yet, minutes after the first PR went up, the directory's CI bot marked it <code>endpoint-unreachable</code> and left a comment that read like a contradiction: <em>"no initialize result (HTTP 200)"</em>.</p>
+
+<p>An HTTP 200 is generally a sign that things worked. Here it was the clue that cracked the case — because our server was fine, and the bug was one English word long.</p>
+
+<h2><span class="h-num">01</span>The pull request</h2>
+<p>The <code>awesome-remote-mcp-servers</code> list accepts one entry per server: the endpoint link, an auth marker, a connector badge and a short description. The repo's checklist is sensible and the contribution was deliberately small. We followed the alphabetical order, the formatting, the auth marker (<code>🔓</code> for no-auth endpoints) and checked that every server answers an MCP <code>initialize</code> call before we opened anything.</p>
+
+<p>The bot gave all three PRs the <code>has-connector</code> label straight away. Then it ran its endpoint probe. PR #9829 (Web SEO) went green on the first try. PRs #9827 and #9828 came back red with <code>endpoint-unreachable</code> and the same comment:</p>
+
+<pre><code><span class="bad">endpoint-unreachable</span> · no initialize result (HTTP 200)</code></pre>
+
+<h2><span class="h-num">02</span>HTTP 200, and still broken</h2>
+<p>When a probe says "unreachable" next to a 200 status code, the network is not the suspect. We hit the endpoints ourselves. The <code>initialize</code> call returned HTTP 200 and a perfectly normal JSON-RPC body: <code>protocolVersion</code>, <code>serverInfo</code>, <code>capabilities</code>, and an <code>instructions</code> string describing the tools and the free tier.</p>
+
+<p>Both servers were healthy — Invoice &amp; Receipt QA at <strong>158/158</strong> server tests, CS &amp; Review Safety QA at <strong>206/206</strong>. Both had passed the same <code>initialize</code> request moments earlier. So why did Web SEO pass the bot and these two fail?</p>
+
+<p>We compared the three <code>initialize</code> responses field by field. The difference was in <code>result.instructions</code>. Invoice and CS ended their description with a pricing sentence:</p>
+
+<pre><code><span class="k">"instructions"</span>: <span class="s">"... Receipts are compact deterministic JSON ... Pricing metadata: first 3 calls per account per UTC day free; $0.02 per call after; Invoice QA bundle (up to 5 tool calls) $0.08."</span></code></pre>
+
+<p>Web SEO's instructions said the same thing without that exact phrase. The directory CI decides whether a response body is a Server-Sent Events stream with a beautifully simple check — <code>text.includes('data:')</code>. Look at the word <strong>metadata</strong>:</p>
+
+<pre><code>me<span class="k">ta</span><span class="bad">data:</span>   <span class="c">// "metadata:" contains "data:"</span></code></pre>
+
+<p>It does. And the CI's next move, once it had decided the response was an SSE stream, was to keep only lines that begin with <code>data:</code> and parse what is left. Our body was a single line of JSON with no <code>data:</code> prefix, so the parser received an empty string, produced no initialize result, and reported the only thing it could: unreachable.</p>
+
+<div class="callout">
+  <span class="c-label">The shape of the bug</span>
+  <p>A substring guard meant to detect a transport format matched inside a normal English sentence in a JSON field. The server was correct, the probe had a 200 response in its hands, and one word in a human-readable description was enough to make the probe throw it away.</p>
+</div>
+
+<h2><span class="h-num">03</span>The fix was one word</h2>
+<p>We changed <code>Pricing metadata:</code> to <code>Pricing info:</code> in <code>server.py</code> on two private repositories — one word, no other edits. Render's auto-deploy picked up each commit and restarted the service in about thirty seconds (17:28:29 and 17:29:17 HST). We re-ran the local suites (<strong>158/158</strong> on invoice, <strong>206/206</strong> on CS), probed both endpoints again, and confirmed the <code>initialize</code> result no longer contains the substring <code>data:</code> anywhere.</p>
+
+<p>Then we edited the PR descriptions once to re-trigger the bot. All three pulls went green: labels <code>endpoint-ok</code> and <code>has-connector</code>, mergeable, clean, <code>+3 −0</code>. As of this writing they are open and waiting for a maintainer — we can't merge someone else's repository, and shouldn't.</p>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>PR</th><th>Server</th><th>Before</th><th>After one word</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9827" target="_blank" rel="noopener">#9827</a></td><td>Invoice &amp; Receipt QA</td><td><code>endpoint-unreachable</code></td><td><code>endpoint-ok</code> · 158/158</td></tr>
+    <tr><td><a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9828" target="_blank" rel="noopener">#9828</a></td><td>CS &amp; Review Safety QA</td><td><code>endpoint-unreachable</code></td><td><code>endpoint-ok</code> · 206/206</td></tr>
+    <tr><td><a href="https://github.com/punkpeye/awesome-remote-mcp-servers/pull/9829" target="_blank" rel="noopener">#9829</a></td><td>Web SEO, OG &amp; WCAG Audit</td><td>passed first try</td><td><code>endpoint-ok</code></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2><span class="h-num">04</span>What we'd do differently</h2>
+<ul>
+  <li><strong>Keep machine-read fields boring.</strong> The <code>instructions</code> field is read by agents and, it turns out, by parsers that are not very careful. Prose there shouldn't contain tokens that look like protocol syntax — <code>data:</code>, <code>event:</code>, <code>id:</code> — even inside an ordinary word.</li>
+  <li><strong>Test through the consumer's heuristic, not your own.</strong> Our tests checked JSON validity, schema and determinism. None of them ran the directory's one-line SSE guess. Replicating a third-party check locally takes two minutes and would have caught this before a bot did.</li>
+  <li><strong>Read "HTTP 200" as evidence.</strong> The error text looked like a network failure, but it carried the status code of a working request. That single detail ruled out DNS, TLS and cold starts immediately.</li>
+  <li><strong>Fix the smallest thing.</strong> One word, two repos, two deploys. No API changes, no version bump, no new dependencies — and we said so in the PR so a maintainer can review the change in seconds.</li>
+</ul>
+
+<h2><span class="h-num">05</span>If you're writing the parser instead</h2>
+<p>Substring checks on response bodies are fragile in both directions: they miss real streams and they fire on innocent prose. A more forgiving order is: look at the <code>Content-Type</code> header first; try <code>JSON.parse</code> on the body; only if that fails, look for lines that genuinely start with <code>data:</code>; and when a parse fails on a 2xx response, report the parse failure — not "unreachable". The distinction between "the server didn't answer" and "we didn't understand the answer" is the difference between a five-minute bug and an afternoon.</p>
+
+<p>For us, the whole detour cost about twenty minutes and one embarrassing comment from a bot. It also gave us the first entry in this journal — and a small reminder of why we ship receipts: <em>the same input should give the same answer, and the answer should say what actually happened.</em> In this case, the answer was hiding inside the word "metadata".</p>
+      </div>
+
+      <footer class="article-foot">
+        <div class="article-tags">
+          <span class="tag is-lilac">Debugging</span>
+          <span class="tag">Joyleestudio Journal</span>
+          <span class="tag">Note 001</span>
+          <span class="tag">2026-12-22</span>
+        </div>
+        <nav class="article-nav" aria-label="More notes"><a href="./"><span>← Index</span><b>All journal notes</b></a><a class="next" href="ten-deterministic-mcps-zero-dollars.html"><span>Older →</span><b>Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn&#x27;t</b></a></nav>
+        <div class="article-cta">
+          <div>
+            <b>Put a receipt behind your next check.</b>
+            <p>Ten deterministic MCP servers are live with 3 free calls a day — or grab an MIT agent skill and drop it straight into your agent.</p>
+          </div>
+          <div class="hero-actions" style="margin-top:0">
+            <a class="btn btn--primary btn--sm" href="../#tools">Explore the servers <span class="ar" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--sm" href="../#downloads">Free downloads</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" aria-label="Joyleestudio — home">
+            <img src="../assets/brand/icon-studio-emblem-256.webp" alt="" width="28" height="28">
+            <span class="wm-name">Joyleestudio</span>
+          </a>
+          <p>Deterministic tools, agent skills and game sound from an independent studio in Hawaii. Built by hand at a $0 bootstrap budget.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="../#vitrine">Vitrine</a></li>
+            <li><a href="../#tools">MCP servers</a></li>
+            <li><a href="../#downloads">Downloads</a></li>
+            <li><a href="../#store">Store shelf</a></li>
+            <li><a href="./">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Discovery files</h4>
+          <ul>
+            <li><a href="../llms.txt">llms.txt</a></li>
+            <li><a href="../rss.xml">rss.xml</a></li>
+            <li><a href="../sitemap.xml">sitemap.xml</a></li>
+            <li><a href="../robots.txt">robots.txt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col is-last">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener">Tool Hub ↗</a></li>
+            <li><a href="https://imloveleejoy-code.github.io/joyleestudio-agent-skills/" target="_blank" rel="noopener">Agent skills docs ↗</a></li>
+            <li><a href="https://apify.com/joyleestudio" target="_blank" rel="noopener">Apify Store ↗</a></li>
+            <li><a href="https://github.com/imloveleejoy-code/joyleestudio-agent-skills" target="_blank" rel="noopener">GitHub ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Joyleestudio. Built by hand, hosted for $0 on GitHub Pages.</span>
+        <span class="mono">No trackers · no cookies · no external requests</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
