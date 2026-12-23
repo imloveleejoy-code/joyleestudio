@@ -1,0 +1,503 @@
+{
+  "schema": "invoice-guard-demo/1.0",
+  "demo_id": "demo_03_clean_pass_ko",
+  "title": "정상 통과 — 한국어 판매 견적서 (KRW): 정규화 ok · 검산 pass · 마진 healthy · 3콜(무료)",
+  "title_en": "Clean Korean sales quote (KRW): normalize ok · math pass · margin healthy · 3 calls (free quota)",
+  "lang": "ko",
+  "scenario": "sales_quote",
+  "endpoint": "https://invoice-receipt-qa-mcp.onrender.com/mcp",
+  "registry_id": "io.github.imloveleejoy-code/invoice-receipt-qa",
+  "captured_at_utc": "2026-12-23T01:26:00Z",
+  "server_versions": {
+    "service_version": "1.0.0",
+    "engine_version": "1.0.0"
+  },
+  "synthetic_notice": "조이 프린트와 견적 번호 Q-2026-0031, 금액은 합성 데모 데이터입니다. 실제 개인정보나 계좌 정보는 없습니다.",
+  "document": {
+    "quote_id": "Q-2026-0031",
+    "vendor": "조이 프린트",
+    "currency": "KRW",
+    "unit_price": "15000",
+    "total": "1650000"
+  },
+  "quote_text": "안녕하세요, 조이 프린트입니다. 2026년 3월 4일자 A5 노트북 100권 견적서를 보내드립니다. 단가 ₩15,000, 공급가액 ₩1,500,000, 부가세 10% ₩150,000, 합계 ₩1,650,000입니다.",
+  "before": {
+    "calls": [
+      {
+        "seq": 1,
+        "tool": "normalize_financial_fields",
+        "arguments": {
+          "fields": [
+            {
+              "id": "quote_date",
+              "kind": "date",
+              "value": "2026년 3월 4일"
+            },
+            {
+              "id": "unit_price",
+              "kind": "money",
+              "value": "₩15,000"
+            },
+            {
+              "id": "vat_rate",
+              "kind": "percent",
+              "value": "10%"
+            }
+          ],
+          "default_country": "KR",
+          "default_currency": "KRW",
+          "lang": "ko"
+        },
+        "is_error": false,
+        "receipt": {
+          "tool": "normalize_financial_fields",
+          "service": "invoice-receipt-qa",
+          "service_version": "1.0.0",
+          "engine_version": "1.0.0",
+          "request_id": "invoice-guard-demo03-1-normalize",
+          "status": "ok",
+          "verdict": "ok",
+          "score": 100,
+          "lang": "ko",
+          "strict": false,
+          "input": {
+            "default_country": "KR",
+            "default_currency": "KRW",
+            "date_order": "auto",
+            "fields": [
+              {
+                "id": "quote_date",
+                "kind": "date",
+                "input": "2026년 3월 4일",
+                "country_hint": "KR"
+              },
+              {
+                "id": "unit_price",
+                "kind": "money",
+                "input": "₩15,000",
+                "country_hint": "KR"
+              },
+              {
+                "id": "vat_rate",
+                "kind": "percent",
+                "input": "10%",
+                "country_hint": "KR"
+              }
+            ],
+            "lang": "ko",
+            "strict": false
+          },
+          "result": {
+            "field_count": 3,
+            "fields": [
+              {
+                "id": "quote_date",
+                "kind": "date",
+                "input": "2026년 3월 4일",
+                "country_hint": "KR",
+                "status": "resolved",
+                "value": "2026-03-04",
+                "reason": null,
+                "note": null,
+                "notes": [],
+                "candidates": [],
+                "iso": "2026-03-04",
+                "iso_datetime": null,
+                "display": "2026년 3월 4일",
+                "convention": "korean_date",
+                "order_source": "named_month",
+                "ambiguous_input": false,
+                "confidence": 100
+              },
+              {
+                "id": "unit_price",
+                "kind": "money",
+                "input": "₩15,000",
+                "country_hint": "KR",
+                "status": "resolved",
+                "value": "15000",
+                "reason": null,
+                "note": null,
+                "notes": [
+                  "구분자 ',' 뒤에 3자리가 있어 천 단위 구분자로 해석했습니다(15000)."
+                ],
+                "candidates": [],
+                "currency": "KRW",
+                "currency_source": "symbol",
+                "currency_token": "₩",
+                "minor_units": 0,
+                "negative": false,
+                "decimal_separator": null,
+                "thousands_separator": ",",
+                "separator_style": "thousands_only",
+                "rounded": false,
+                "confidence": 100
+              },
+              {
+                "id": "vat_rate",
+                "kind": "percent",
+                "input": "10%",
+                "country_hint": "KR",
+                "status": "resolved",
+                "value": "10",
+                "reason": null,
+                "note": null,
+                "notes": [],
+                "candidates": [],
+                "negative": false,
+                "decimal_separator": null,
+                "thousands_separator": null,
+                "separator_style": "plain_integer",
+                "unit": "%",
+                "confidence": 100
+              }
+            ],
+            "counts": {
+              "resolved": 3,
+              "ambiguous": 0,
+              "unverified": 0,
+              "invalid": 0
+            },
+            "unresolved_ids": [],
+            "default_country": "KR",
+            "default_currency": "KRW",
+            "date_order": "auto",
+            "summary": "필드 3개를 모두 정규화했습니다."
+          },
+          "issues": [],
+          "fix_summary": null,
+          "rule_ids": [
+            "IR-NORM-01",
+            "IR-NORM-02",
+            "IR-NORM-03",
+            "IR-NORM-04",
+            "IR-NORM-05",
+            "IR-NORM-06",
+            "IR-NORM-07",
+            "IR-NORM-08",
+            "IR-NORM-09",
+            "IR-NORM-10"
+          ],
+          "warnings": [],
+          "_stored_receipt_note": "trimmed keys: rules, free_taste, upgrade"
+        }
+      },
+      {
+        "seq": 2,
+        "tool": "audit_invoice_math",
+        "arguments": {
+          "currency": "KRW",
+          "line_items": [
+            {
+              "description": "A5 노트북 (인쇄)",
+              "qty": 100,
+              "unit_price": "15000",
+              "line_total": "1500000"
+            }
+          ],
+          "subtotal": "1500000",
+          "tax_rate": "10",
+          "tax_amount": "150000",
+          "total": "1650000",
+          "lang": "ko"
+        },
+        "is_error": false,
+        "receipt": {
+          "tool": "audit_invoice_math",
+          "service": "invoice-receipt-qa",
+          "service_version": "1.0.0",
+          "engine_version": "1.0.0",
+          "request_id": "invoice-guard-demo03-2-audit",
+          "status": "ok",
+          "verdict": "pass",
+          "score": 100,
+          "lang": "ko",
+          "strict": false,
+          "input": {
+            "currency": "KRW",
+            "line_items": [
+              {
+                "description": "A5 노트북 (인쇄)",
+                "qty": "100",
+                "unit_price": "15000",
+                "line_total": "1500000"
+              }
+            ],
+            "subtotal": "1500000",
+            "discount": null,
+            "tax_rate": "10",
+            "tax_amount": "150000",
+            "tax_base": "after_discount",
+            "taxable_shipping": false,
+            "shipping": "0",
+            "tip": "0",
+            "total": "1650000",
+            "tolerance": "1",
+            "rounding": "half_up",
+            "lang": "ko",
+            "strict": false
+          },
+          "result": {
+            "currency": "KRW",
+            "minor_units": 0,
+            "rounding": "half_up",
+            "tolerance": "1",
+            "line_count": 1,
+            "lines": [
+              {
+                "index": 1,
+                "description": "A5 노트북 (인쇄)",
+                "qty": "100",
+                "unit_price": "15000",
+                "computed_line_total": "1500000",
+                "stated_line_total": "1500000",
+                "difference": "0",
+                "status": "pass",
+                "fix": null
+              }
+            ],
+            "computed_subtotal": "1500000",
+            "stated_subtotal": "1500000",
+            "subtotal_difference": "0",
+            "subtotal_status": "pass",
+            "discount": {
+              "type": "none",
+              "value": null,
+              "computed_amount": "0",
+              "stated_amount": null,
+              "difference": null,
+              "status": "none",
+              "implied_percent": null
+            },
+            "tax_base": "after_discount",
+            "taxable_base": "1500000",
+            "tax_rate": "10",
+            "expected_tax": "150000",
+            "stated_tax": "150000",
+            "tax_difference": "0",
+            "tax_status": "pass",
+            "shipping": "0",
+            "tip": "0",
+            "taxable_shipping": false,
+            "computed_total": "1650000",
+            "stated_total": "1650000",
+            "total_difference": "0",
+            "total_status": "pass",
+            "formula": "1500000 - 0 + 150000 + 0 + 0 = 1650000",
+            "checks": {
+              "performed": 4,
+              "passed": 4,
+              "failed": 0,
+              "unverified": 0
+            },
+            "checks_performed": [
+              "line_items[0].line_total",
+              "subtotal",
+              "tax_amount",
+              "total"
+            ],
+            "checks_unverified": [],
+            "summary": "검사 4건 모두 통과 — 인보이스 계산이 1 KRW 허용 오차 내에서 정확합니다."
+          },
+          "issues": [],
+          "fix_summary": null,
+          "rule_ids": [
+            "IR-CUR-01",
+            "IR-TOL-01",
+            "IR-MATH-01",
+            "IR-MATH-02",
+            "IR-MATH-03",
+            "IR-MATH-04",
+            "IR-MATH-05",
+            "IR-MATH-06"
+          ],
+          "warnings": [],
+          "_stored_receipt_note": "trimmed keys: rules, free_taste, upgrade"
+        }
+      },
+      {
+        "seq": 3,
+        "tool": "calc_margin_breakeven",
+        "arguments": {
+          "currency": "KRW",
+          "sale_price": "15000",
+          "unit_cost": "4000",
+          "waste_pct": "5",
+          "packaging_cost": "500",
+          "payment_fee_pct": "2",
+          "delivery_fee_pct": "12",
+          "delivery_fee_fixed": "3000",
+          "target_margin_pct": "25",
+          "min_margin_pct": "10",
+          "lang": "ko"
+        },
+        "is_error": false,
+        "receipt": {
+          "tool": "calc_margin_breakeven",
+          "service": "invoice-receipt-qa",
+          "service_version": "1.0.0",
+          "engine_version": "1.0.0",
+          "request_id": "invoice-guard-demo03-3-margin",
+          "status": "ok",
+          "verdict": "healthy",
+          "score": 100,
+          "lang": "ko",
+          "strict": false,
+          "input": {
+            "currency": "KRW",
+            "sale_price": "15000",
+            "unit_cost": "4000",
+            "waste_pct": "5",
+            "packaging_cost": "500",
+            "other_fixed_cost": "0",
+            "payment_fee_pct": "2",
+            "payment_fee_fixed": "0",
+            "platform_fee_pct": "0",
+            "platform_fee_fixed": "0",
+            "delivery_fee_pct": "12",
+            "delivery_fee_fixed": "3000",
+            "target_margin_pct": "25",
+            "min_margin_pct": "10",
+            "lang": "ko",
+            "strict": false
+          },
+          "result": {
+            "currency": "KRW",
+            "minor_units": 0,
+            "sale_price": "15000",
+            "costs": {
+              "unit_cost": "4000",
+              "waste_pct": "5",
+              "waste_adjusted_cost": "4211",
+              "packaging_cost": "500",
+              "other_fixed_cost": "0",
+              "total_product_cost": "4711"
+            },
+            "fees": {
+              "components": {
+                "payment": {
+                  "pct": "2",
+                  "fixed": "0",
+                  "pct_amount": "300",
+                  "amount": "300"
+                },
+                "platform": {
+                  "pct": "0",
+                  "fixed": "0",
+                  "pct_amount": "0",
+                  "amount": "0"
+                },
+                "delivery": {
+                  "pct": "12",
+                  "fixed": "3000",
+                  "pct_amount": "1800",
+                  "amount": "4800"
+                }
+              },
+              "total_pct": "14",
+              "total_fixed": "3000",
+              "total_fee_amount": "5100",
+              "effective_fee_rate_pct": "34.00"
+            },
+            "net_profit": "5189",
+            "net_margin_pct": "34.59",
+            "margin_before_fees_pct": "68.59",
+            "breakeven_price": "8966",
+            "target_margin": {
+              "margin_pct": "25",
+              "price": "12641",
+              "gap_to_target_price": "-2359",
+              "achieved": true
+            },
+            "min_margin": {
+              "margin_pct": "10",
+              "floor_price": "10147"
+            },
+            "max_discount": {
+              "amount": "4853",
+              "pct": "32.35",
+              "floor_price": "10147",
+              "floor_met": true,
+              "shortfall": "0"
+            },
+            "formula": "profit = 15000 - 4211 - 500 - 0 - 5100 = 5189; margin = 5189 / 15000 = 34.59%",
+            "summary": "건당 순이익 5189 KRW(순마진 34.59%)로 목표 25%를 충족합니다. 손익분기 8966 KRW, 마지노선 10147 KRW까지 최대 4853 KRW(32.35%) 할인 가능합니다."
+          },
+          "issues": [],
+          "fix_summary": null,
+          "rule_ids": [
+            "IR-MB-01",
+            "IR-MB-02",
+            "IR-MB-03",
+            "IR-MB-04",
+            "IR-MB-05",
+            "IR-MB-06",
+            "IR-MB-07",
+            "IR-MB-08",
+            "IR-MB-09"
+          ],
+          "warnings": [],
+          "_stored_receipt_note": "trimmed keys: rules, free_taste, upgrade"
+        }
+      }
+    ],
+    "gate_verdict": "pass",
+    "normalize": {
+      "verdict": "ok",
+      "score": 100,
+      "counts": {
+        "resolved": 3,
+        "ambiguous": 0,
+        "unverified": 0,
+        "invalid": 0
+      },
+      "unresolved_ids": [],
+      "summary": "필드 3개를 모두 정규화했습니다."
+    },
+    "audit": {
+      "verdict": "pass",
+      "score": 100,
+      "issue_count": 0,
+      "issue_codes": [],
+      "fix_summary": null,
+      "checks": {
+        "performed": 4,
+        "passed": 4,
+        "failed": 0,
+        "unverified": 0
+      },
+      "computed_total": "1650000",
+      "stated_total": "1650000",
+      "summary": "검사 4건 모두 통과 — 인보이스 계산이 1 KRW 허용 오차 내에서 정확합니다."
+    },
+    "margin": {
+      "verdict": "healthy",
+      "score": 100,
+      "net_profit": "5189",
+      "net_margin_pct": "34.59",
+      "breakeven_price": "8966",
+      "target_margin": {
+        "margin_pct": "25",
+        "price": "12641",
+        "gap_to_target_price": "-2359",
+        "achieved": true
+      },
+      "max_discount": {
+        "amount": "4853",
+        "pct": "32.35",
+        "floor_price": "10147",
+        "floor_met": true,
+        "shortfall": "0"
+      },
+      "summary": "건당 순이익 5189 KRW(순마진 34.59%)로 목표 25%를 충족합니다. 손익분기 8966 KRW, 마지노선 10147 KRW까지 최대 4853 KRW(32.35%) 할인 가능합니다."
+    }
+  },
+  "after": {
+    "final_quote": "안녕하세요, 조이 프린트입니다. 2026년 3월 4일자 A5 노트북 100권 견적서를 보내드립니다. 단가 ₩15,000, 공급가액 ₩1,500,000, 부가세 10% ₩150,000, 합계 ₩1,650,000입니다.",
+    "calls": [],
+    "same_as_draft": true,
+    "gate_verdict": "pass",
+    "note": "견적서가 이미 세 검사(정규화 100 · 검산 100 · 마진 100)를 통과해 수정과 재검수가 필요 없었습니다 (0 rewrites, 3 calls = 무료 3회/일).",
+    "receipt_line": "QA: invoice-guard ✓ pass · audit_invoice_math 100/100 (pass) · duplicates n/a · fraud n/a · normalize ok (100/100) · margin healthy (100/100) · 3 calls · invoice-receipt-qa 1.0.0 · 2026-12-23 UTC"
+  }
+}
