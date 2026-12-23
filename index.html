@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joyleestudio — Deterministic tools, carved with care</title>
+  <meta name="description" content="Joyleestudio is the independent studio of Joy — 10 deterministic MCP servers, drop-in agent skills, JSON-receipt QA tools and a build-in-public journal. Free to try, built at a $0 budget.">
+  <meta name="keywords" content="Joyleestudio, MCP server, Model Context Protocol, deterministic tools, AI agent skills, SKILL.md, llms.txt, JSON receipt, Roblox GLB QA, invoice QA, SEO audit, agent SEO, indie studio, Joy">
+  <meta name="author" content="Joyleestudio">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090B">
+  <link rel="canonical" href="https://imloveleejoy-code.github.io/joyleestudio/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Joyleestudio">
+  <meta property="og:title" content="Joyleestudio — Deterministic tools, carved with care">
+  <meta property="og:description" content="An independent studio in Hawaii: 10 live deterministic MCP servers, MIT agent skills, compact JSON receipts and a build-in-public journal. Built at a $0 bootstrap budget.">
+  <meta property="og:url" content="https://imloveleejoy-code.github.io/joyleestudio/">
+  <meta property="og:image" content="https://imloveleejoy-code.github.io/joyleestudio/assets/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Joyleestudio — frosted-lilac prism emblem over a dark editorial gallery">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Joyleestudio — Deterministic tools, carved with care">
+  <meta name="twitter:description" content="10 live deterministic MCP servers, MIT agent skills, JSON receipts and a build-in-public journal — built at a $0 bootstrap budget.">
+  <meta name="twitter:image" content="https://imloveleejoy-code.github.io/joyleestudio/assets/brand/og-image.png">
+
+  <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Joyleestudio Journal — RSS" href="rss.xml">
+
+  <link rel="preload" href="assets/fonts/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-500.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/studio.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Structured data: Person + Organization + WebSite + Tools + Journal + Downloads -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#joy",
+        "name": "Joy",
+        "alternateName": "Joylee",
+        "jobTitle": "Carpenter and independent builder",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/",
+        "worksFor": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" },
+        "address": { "@type": "PostalAddress", "addressRegion": "Hawaii", "addressCountry": "US" },
+        "knowsAbout": ["Model Context Protocol", "deterministic QA", "AI agent skills", "woodworking", "game music"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization",
+        "name": "Joyleestudio",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/",
+        "logo": "https://imloveleejoy-code.github.io/joyleestudio/assets/brand/icon-studio-emblem-256.webp",
+        "description": "Independent studio shipping deterministic MCP servers, drop-in agent skills, JSON-receipt QA tools and game music at a $0 bootstrap budget.",
+        "founder": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#joy" },
+        "areaServed": "Worldwide",
+        "sameAs": [
+          "https://imloveleejoy-code.github.io/joyleestudio-tools/",
+          "https://imloveleejoy-code.github.io/joyleestudio-agent-skills/",
+          "https://github.com/imloveleejoy-code/joyleestudio-agent-skills",
+          "https://apify.com/joyleestudio",
+          "https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#website",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/",
+        "name": "Joyleestudio",
+        "publisher": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Blog",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#journal",
+        "name": "Joyleestudio Journal",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/",
+        "publisher": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" },
+        "blogPost": [
+          {
+            "@type": "BlogPosting",
+            "headline": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI",
+            "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html",
+            "datePublished": "2026-12-22"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn't",
+            "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html",
+            "datePublished": "2026-12-22"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO (llms.txt, SKILL.md & .well-known/mcp.json)",
+            "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html",
+            "datePublished": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://imloveleejoy-code.github.io/joyleestudio/#downloads",
+        "name": "Joyleestudio free digital downloads",
+        "itemListElement": [
+          {
+            "@type": "ListItem", "position": 1,
+            "item": {
+              "@type": "DigitalDocument", "name": "reply-guard — Agent Skill",
+              "description": "Pre-send safety gate for customer-service replies and review responses (EN & KO).",
+              "url": "https://imloveleejoy-code.github.io/joyleestudio/downloads/reply-guard-SKILL.md", "encodingFormat": "text/markdown",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 2,
+            "item": {
+              "@type": "DigitalDocument", "name": "invoice-guard — Agent Skill",
+              "description": "Pre-pay gate for invoices, receipts, quotes and vendor payment requests (EN & KO).",
+              "url": "https://imloveleejoy-code.github.io/joyleestudio/downloads/invoice-guard-SKILL.md", "encodingFormat": "text/markdown",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 3,
+            "item": {
+              "@type": "DigitalDocument", "name": "ship-check — Agent Skill",
+              "description": "Pre-ship gate for web pages: SEO, Open Graph, WCAG contrast, alt text and broken links.",
+              "url": "https://imloveleejoy-code.github.io/joyleestudio/downloads/ship-check-SKILL.md", "encodingFormat": "text/markdown",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem", "position": 4,
+            "item": {
+              "@type": "DigitalDocument", "name": "invoice-guard — sample JSON receipt (clean pass, KO)",
+              "description": "A real clean-pass receipt from a live Korean sales quote: normalize ok, invoice math pass 100/100, margin healthy.",
+              "url": "https://imloveleejoy-code.github.io/joyleestudio/downloads/sample-receipt-invoice-guard-ko.json", "encodingFormat": "application/json",
+              "license": "https://opensource.org/licenses/MIT",
+              "author": { "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization" }
+            }
+          }
+        ]
+      },
+      {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://imloveleejoy-code.github.io/joyleestudio/#tools",
+  "name": "Joyleestudio live MCP servers",
+  "numberOfItems": 10,
+  "itemListOrder": "https://schema.org/ItemListOrderAscending",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Completion Receipt QA",
+        "description": "Pre-release image & asset QA with a 100-point deterministic receipt.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=completion-receipt-qa",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcompletion-receipt-qa/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free single-image checks / day → $0.90 per image · $4.50 per 5-image bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Roblox GLB Spec QA",
+        "description": "Validates any .glb against documented Roblox UGC & prop specs in ~3 ms.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-glb-spec-qa",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Froblox-glb-spec-qa/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa",
+          "https://apify.com/joyleestudio/roblox-glb-spec-qa"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free single checks / day → $0.02 per GLB · $0.08 per 5-GLB batch ($0.016 each)"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Web SEO, OG & WCAG Audit",
+        "description": "Zero-browser audit for any public URL: SEO meta, Open Graph, WCAG contrast, broken links.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=web-seo-a11y",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fweb-seo-a11y/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y",
+          "https://apify.com/joyleestudio/web-seo-a11y"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free page audits / day → $0.02 per page · $0.08 per 5-page batch · check_color_contrast is always free"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "YouTube & Shorts Hook Analyzer",
+        "description": "Transcript + first-3-second hook analysis for any YouTube video or Short, as structured JSON.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=youtube-hook-analyzer",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fyoutube-transcript-hook/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free single calls / day → $0.02 per video · $0.08 per 5-video batch ($0.016 each)"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Global Size Converter",
+        "description": "Source-cited clothing, shoe, ring, belt, hat and pet size conversions across 11 tables.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=global-size-converter",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fglobal-size-converter/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free lookups / day → $0.02 per lookup · $0.08 per 50-SKU bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "TastefullyJOY Kitchen MCP",
+        "description": "Deterministic kitchen calculator: non-linear recipe scaling, 5-country cups, appliances, allergens and kimchi salt %.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=tastefullyjoy-kitchen",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Ftastefullyjoy-kitchen/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free calls / day → $0.02 per call · $0.08 per 5-call kitchen bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Invoice & Receipt QA MCP",
+        "description": "Deterministic invoice & receipt QA: Decimal-exact math audit, duplicate charges, fraud screening, field normalization and margin.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=invoice-receipt-qa",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Finvoice-receipt-qa/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa",
+          "https://apify.com/joyleestudio/invoice-receipt-qa"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free calls / day → $0.02 per call · $0.08 per 5-call invoice bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "CS & Review Safety QA MCP",
+        "description": "Deterministic CS reply & review QA: PII, refund promises, spam signals, refund policy, redaction and tone.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=cs-review-qa",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcs-review-qa/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa",
+          "https://apify.com/joyleestudio/cs-review-qa"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free calls / day → $0.02 per call · $0.08 per 5-call CS bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Roblox UGC Policy QA MCP",
+        "description": "Deterministic Roblox UGC pre-upload policy QA: metadata, attachment names, texture policy, rejection triage and Robux net.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-ugc-policy",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Froblox-ugc-policy/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free calls / day → $0.02 per call · $0.08 per 5-call Roblox UGC pre-upload policy bundle"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Grain by Joy Woodworking MCP",
+        "description": "Deterministic woodworking calculator: lumber sizes, board feet, wood glossary, screw/pilot sizes and sandpaper grit.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (remote MCP server over Streamable HTTP)",
+        "softwareVersion": "1.1",
+        "url": "https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=grain-woodworking",
+        "sameAs": [
+          "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fgrain-woodworking/versions/1.0.0",
+          "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking"
+        ],
+        "provider": {
+          "@id": "https://imloveleejoy-code.github.io/joyleestudio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "3 free calls / day → $0.02 per call · $0.08 per 5-call woodworking bundle"
+        }
+      }
+    }
+  ]
+}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="wordmark" href="./" aria-label="Joyleestudio — home">
+        <img src="assets/brand/icon-studio-emblem-256.webp" alt="" width="28" height="28">
+        <span class="wm-name">Joyleestudio</span>
+        <span class="wm-tag">STUDIO</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#vitrine">Vitrine</a>
+        <a href="#tools">Tools</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#store">Store</a>
+        <a href="#journal">Journal</a>
+        <a href="#studio">Studio</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn--ghost btn--sm" href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener">Tool Hub <span class="ar" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="header-progress" data-progress aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- ADSENSE_SLOT: reserved clean slot for Google AdSense — see README.md "Monetization slots". Deliberately invisible (comment only) until organic traffic exists. -->
+
+    <!-- ================= HERO / 3D VITRINE ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="gridlines" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Joyleestudio · Independent studio · Hawaii</p>
+          <h1 id="hero-title">Deterministic tools, <span class="accent">carved</span> with care.</h1>
+          <p class="hero-lead">Joyleestudio is the independent studio of <strong>Joy</strong> — a carpenter and builder in Hawaii shipping MCP servers, drop-in agent skills and game sound at a <strong>$0 bootstrap budget</strong>. Every check ends in a compact JSON receipt: pass, needs_fix — or an honest unverified.</p>
+          <div class="hero-actions">
+            <button class="btn btn--primary" type="button" data-inspect="mcp-core">Inspect the artifacts <span class="ar" aria-hidden="true">→</span></button>
+            <a class="btn btn--ghost" href="#journal">Read the journal</a>
+            <a class="btn btn--text" href="#downloads">Free downloads ↓</a>
+          </div>
+          <div class="hero-meta" role="list" aria-label="Studio facts verified 2026-12-22">
+            <div role="listitem"><b>10</b><span>Live MCP servers</span></div>
+            <div role="listitem"><b>10<span class="unit">/10</span></b><span>MCP Registry active</span></div>
+            <div role="listitem"><b>10<span class="unit">/10</span></b><span>Glama healthy · TDQS A</span></div>
+            <div role="listitem"><b>$0<span class="unit">USD</span></b><span>Bootstrap budget</span></div>
+          </div>
+        </div>
+
+        <div class="stage-col">
+          <div class="stage" data-stage role="img" aria-label="Interactive 3D vitrine: a frosted-lilac rounded-diamond prism with two glossy eyes, orbited by five artifact tiles — MCP Core, Skill Sheet, Receipt Tablet, Roblox Crystal and Music Disc. Drag to orbit, click a tile to inspect it.">
+            <canvas data-stage-canvas aria-hidden="true"></canvas>
+            <div class="stage-poster" aria-hidden="true">
+              <div class="prism"><span class="p-plate"></span><span class="p-eye e1"></span><span class="p-eye e2"></span></div>
+            </div>
+            <span class="stage-frame" aria-hidden="true"></span>
+            <i class="stage-corner tl" aria-hidden="true"></i><i class="stage-corner tr" aria-hidden="true"></i>
+            <i class="stage-corner bl" aria-hidden="true"></i><i class="stage-corner br" aria-hidden="true"></i>
+            <div class="stage-meta tl">Vitrine 01 — Frosted prism</div>
+            <div class="stage-meta tr"><span class="live" aria-hidden="true"></span><span data-render-label>Initializing</span></div>
+            <div class="stage-meta bl">Drag to orbit · click a tile</div>
+            <div class="stage-labels" aria-hidden="true"></div>
+          </div>
+          <div class="artifact-chips" role="group" aria-label="Inspect a studio artifact">
+            <button type="button" class="chip" data-chip="mcp-core" data-short="MCP CORE" aria-pressed="false"><span class="n">01</span> MCP Core</button>
+            <button type="button" class="chip" data-chip="skill-sheet" data-short="SKILL.MD" aria-pressed="false"><span class="n">02</span> Skill Sheet</button>
+            <button type="button" class="chip" data-chip="receipt-tablet" data-short="RECEIPT" aria-pressed="false"><span class="n">03</span> Receipt</button>
+            <button type="button" class="chip" data-chip="roblox-crystal" data-short="GLB SPEC" aria-pressed="false"><span class="n">04</span> GLB Crystal</button>
+            <button type="button" class="chip" data-chip="music-disc" data-short="MUSIC DISC" aria-pressed="false"><span class="n">05</span> Music</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 01 · VITRINE ================= -->
+    <section class="section" id="vitrine" aria-labelledby="vitrine-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>01</b><i></i><span>Vitrine</span></div>
+            <h2 class="sec-title" id="vitrine-title">Five artifacts from the studio shelf.</h2>
+            <p class="sec-lead">Each piece is a working part of Joyleestudio. Open its spec sheet here, or click the same piece in the 3D vitrine above to inspect it.</p>
+          </div>
+          <div class="sh-side"><span class="sh-index">01</span></div>
+        </div>
+
+        <div class="vitrine">
+          <article class="artifact-card" id="artifact-mcp-core" data-artifact="mcp-core" data-index="01" data-short="MCP CORE" data-reveal>
+            <div class="ac-top"><span class="ac-idx">01 / 05</span><img class="ac-icon" src="assets/brand/icon-studio-emblem-256.webp" alt="" width="42" height="42" loading="lazy"></div>
+            <h3>MCP Deterministic Core</h3>
+            <div class="ac-sub">10 live servers · one contract</div>
+            <p class="ac-desc">Ten stateless Streamable-HTTP MCP servers that return the same JSON every time — no LLM in the loop. Verdict, score, rule IDs and an explicit unverified list.</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <div class="ac-more artifact-detail">
+                <p class="d-desc">Joyleestudio builds deterministic QA and calculator services for AI agents: pre-release image QA, Roblox GLB spec checks, Roblox UGC policy, SEO &amp; WCAG audits, YouTube hook analysis, size conversion, a kitchen calculator, invoice &amp; receipt QA, CS &amp; review safety QA and a woodworking calculator. Every server is stateless JSON-RPC 2.0 over Streamable HTTP and needs no API key on its direct endpoint.</p>
+                <dl class="spec">
+                  <dt>Servers</dt><dd>10 live · MCP schema v1.1 (annotations + outputSchema)</dd>
+                  <dt>Transport</dt><dd>Streamable HTTP · JSON-RPC 2.0 · protocol 2025-03-26</dd>
+                  <dt>Contract</dt><dd>verdict · 0–100 score · error_codes · unverified[]</dd>
+                  <dt>Registry</dt><dd>Official MCP Registry 10/10 Active (v1.0.0)</dd>
+                  <dt>Glama</dt><dd>10/10 Healthy · ownership verified · TDQS grade A (3.9–4.6 / 5.0)</dd>
+                  <dt>Free tier</dt><dd>3 calls per day → $0.02 / call · $0.08 per 5-call bundle</dd>
+                  <dt>Cold start</dt><dd>Render Free — up to ~50 s after ~15 min idle</dd>
+                </dl>
+                <div class="ac-links">
+                  <a href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener" data-primary>Open Tool Hub <span aria-hidden="true">↗</span></a>
+                  <a href="https://imloveleejoy-code.github.io/joyleestudio-agent-skills/" target="_blank" rel="noopener">Public docs <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </details>
+            <div class="ac-actions"><button type="button" class="inspect-btn" data-inspect="mcp-core"><span class="plus" aria-hidden="true">+</span>Inspect</button><span class="ac-note">Live</span></div>
+          </article>
+
+          <article class="artifact-card" id="artifact-skill-sheet" data-artifact="skill-sheet" data-index="02" data-short="SKILL.MD" data-reveal>
+            <div class="ac-top"><span class="ac-idx">02 / 05</span><img class="ac-icon" src="assets/brand/icon-cs-review-256.webp" alt="" width="42" height="42" loading="lazy"></div>
+            <h3>Agent Skill Sheet</h3>
+            <div class="ac-sub">SKILL.md · drop-in gates</div>
+            <p class="ac-desc">Three MIT Agent Skills — reply-guard, invoice-guard and ship-check — that wrap the live MCP servers in a strict pre-send, pre-pay and pre-ship gate.</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <div class="ac-more artifact-detail">
+                <p class="d-desc">Each skill ships as a single SKILL.md with YAML frontmatter, English and Korean trigger phrases, hard rules and a one-line QA receipt format. The skills call the public MCP endpoints; if a receipt cannot be obtained, the verdict is unverified — never an invented pass.</p>
+                <dl class="spec">
+                  <dt>Files</dt><dd>reply-guard · invoice-guard · ship-check</dd>
+                  <dt>Verified</dt><dd>34/34 · 33/33 · 32/32 checks (live + offline)</dd>
+                  <dt>Language</dt><dd>English + Korean triggers</dd>
+                  <dt>License</dt><dd>MIT — free to drop into any agent</dd>
+                  <dt>Servers</dt><dd>cs-review-qa · invoice-receipt-qa · web-seo-a11y</dd>
+                </dl>
+                <div class="ac-links">
+                  <a href="#downloads" data-primary>Get the downloads <span aria-hidden="true">↓</span></a>
+                  <a href="https://imloveleejoy-code.github.io/joyleestudio-agent-skills/" target="_blank" rel="noopener">Public repo <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </details>
+            <div class="ac-actions"><button type="button" class="inspect-btn" data-inspect="skill-sheet"><span class="plus" aria-hidden="true">+</span>Inspect</button><span class="ac-note">Free · MIT</span></div>
+          </article>
+
+          <article class="artifact-card" id="artifact-receipt-tablet" data-artifact="receipt-tablet" data-index="03" data-short="RECEIPT" data-reveal>
+            <div class="ac-top"><span class="ac-idx">03 / 05</span><img class="ac-icon" src="assets/brand/icon-invoice-receipt-256.webp" alt="" width="42" height="42" loading="lazy"></div>
+            <h3>Receipt Tablet</h3>
+            <div class="ac-sub">Compact JSON receipts</div>
+            <p class="ac-desc">Every tool call ends in a compact JSON receipt: verdict, score, rule_ids, fix_summary and what could not be verified. <span class="mono">2 × $19.99</span> written as <span class="mono">$40.00</span> becomes needs_fix 25/100 → 39.98 → pass 100/100.</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <div class="ac-more artifact-detail">
+                <p class="d-desc">The Receipt Museum is the studio's visual language: thermal-receipt typography on a Swiss grid, each poster a real receipt from a live run. The same receipts ship inside every tool response, so an agent can quote a decision instead of a vibe.</p>
+                <dl class="spec">
+                  <dt>Example</dt><dd>audit_invoice_math · needs_fix 25/100 → pass 100/100</dd>
+                  <dt>Money</dt><dd>exact decimal strings (ISO 4217, 32 currencies)</dd>
+                  <dt>Rules</dt><dd>rule_ids + human-readable rules[] + warnings[]</dd>
+                  <dt>Unverified</dt><dd>explicit list — never guessed</dd>
+                  <dt>Test suites</dt><dd>158/158 invoice-receipt-qa · 206/206 cs-review-qa</dd>
+                </dl>
+                <div class="ac-links">
+                  <a href="downloads/sample-receipt-invoice-guard-ko.json" download="sample-receipt-invoice-guard-ko.json" data-primary>Sample JSON receipt <span aria-hidden="true">↓</span></a>
+                  <a href="blog/posters-vs-agent-seo.html">Poster story <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </details>
+            <div class="ac-actions"><button type="button" class="inspect-btn" data-inspect="receipt-tablet"><span class="plus" aria-hidden="true">+</span>Inspect</button><span class="ac-note">Sample · JSON</span></div>
+          </article>
+
+          <article class="artifact-card" id="artifact-roblox-crystal" data-artifact="roblox-crystal" data-index="04" data-short="GLB SPEC" data-reveal>
+            <div class="ac-top"><span class="ac-idx">04 / 05</span><img class="ac-icon" src="assets/brand/icon-roblox-glb-qa-256.webp" alt="" width="42" height="42" loading="lazy"></div>
+            <h3>Roblox Low-Poly Crystal</h3>
+            <div class="ac-sub">4,000-triangle budget</div>
+            <p class="ac-desc">Roblox GLB Spec QA checks a <span class="mono">.glb</span> against 9 documented asset types in ~2.5 ms: triangle budget, single mesh &amp; material, textures ≤1024, UVs, normals, bounds and file integrity.</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <div class="ac-more artifact-detail">
+                <p class="d-desc">Built for Roblox UGC creators and the agents that help them. Draco- or meshopt-compressed GLBs are rejected as unsupported_version instead of guessed, and clipping, lighting and upload eligibility stay explicitly studio_unverified.</p>
+                <dl class="spec">
+                  <dt>Budget</dt><dd>4,000 tris rigid accessory · 20,000 props</dd>
+                  <dt>Asset types</dt><dd>9 — hat, hair, face, back, waist, shoulder, front, neck, generic prop</dd>
+                  <dt>Speed</dt><dd>~2.5 ms per 4,000-triangle GLB · 24.5 MB idle RSS</dd>
+                  <dt>Tests</dt><dd>191/191 server checks</dd>
+                  <dt>Paid</dt><dd>Apify Store — $0.02 / GLB · $0.08 per 5-GLB batch</dd>
+                  <dt>Free</dt><dd>3 single checks per day on the MCP endpoint</dd>
+                </dl>
+                <div class="ac-links">
+                  <a href="https://apify.com/joyleestudio/roblox-glb-spec-qa" target="_blank" rel="noopener" data-primary>Open on Apify Store <span aria-hidden="true">↗</span></a>
+                  <a href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-glb-spec-qa" target="_blank" rel="noopener">Try the MCP <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </details>
+            <div class="ac-actions"><button type="button" class="inspect-btn" data-inspect="roblox-crystal"><span class="plus" aria-hidden="true">+</span>Inspect</button><span class="ac-note">$0.02 / GLB</span></div>
+          </article>
+
+          <article class="artifact-card" id="artifact-music-disc" data-artifact="music-disc" data-index="05" data-short="MUSIC DISC" data-reveal>
+            <div class="ac-top"><span class="ac-idx">05 / 05</span><img class="ac-icon" src="assets/brand/logo-master-frosted-lilac-256.png" alt="" width="42" height="42" loading="lazy"></div>
+            <h3>Music Disc · Waveform Ring</h3>
+            <div class="ac-sub">Dark fantasy game score</div>
+            <p class="ac-desc"><em>Dark Fantasy Game Theme — Cathedral of Shadows</em>: a five-track dark-fantasy game theme by Joyleestudio, released independently through DistroKid.</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <div class="ac-more artifact-detail">
+                <p class="d-desc">Music is the studio's other release track: game and anime-style background music composed with Suno and distributed through DistroKid at $0 upfront. Joyleestudio's first two albums — Neon Sky Arcade (10 tracks) and Cathedral of Shadows (5 tracks) — were submitted on 2026-12-21.</p>
+                <dl class="spec">
+                  <dt>Album</dt><dd>Dark Fantasy Game Theme — Cathedral of Shadows</dd>
+                  <dt>Tracks</dt><dd>5</dd>
+                  <dt>Artist</dt><dd>Joyleestudio</dd>
+                  <dt>Release</dt><dd>DistroKid · submitted 2026-12-21 · $0 upfront</dd>
+                </dl>
+                <div class="ac-links">
+                  <a href="https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows" target="_blank" rel="noopener" data-primary>Listen on DistroKid <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </details>
+            <div class="ac-actions"><button type="button" class="inspect-btn" data-inspect="music-disc"><span class="plus" aria-hidden="true">+</span>Inspect</button><span class="ac-note">Listen</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 · TOOLS ================= -->
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>02</b><i></i><span>MCP servers</span></div>
+            <h2 class="sec-title" id="tools-title">Ten deterministic servers, live today.</h2>
+            <p class="sec-lead">Stateless Streamable-HTTP MCP servers for AI agents. Every call returns the same JSON twice — verdict, score, error codes and an honest unverified list. Official MCP Registry 10/10 Active · Glama 10/10 Healthy · TDQS grade A.</p>
+          </div>
+          <div class="sh-side"><span class="sh-index">02</span></div>
+        </div>
+
+        <div class="tools-grid">
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=completion-receipt-qa" target="_blank" rel="noopener" title="3 free single-image checks / day → $0.90 per image · $4.50 per 5-image bundle">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-completion-receipt-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">01</span></div>
+            <h3>Completion Receipt QA</h3>
+            <p>Pre-release image &amp; asset QA with a 100-point deterministic receipt.</p>
+            <p class="tc-price mono">3 free/day → $0.90 / img · $4.50 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 3.9</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-glb-spec-qa" target="_blank" rel="noopener" title="3 free single checks / day → $0.02 per GLB · $0.08 per 5-GLB batch ($0.016 each)">
+            <span class="tc-flag">Apify live</span><div class="tc-top"><img class="tc-icon" src="assets/brand/icon-roblox-glb-qa-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">02</span></div>
+            <h3>Roblox GLB Spec QA</h3>
+            <p>Validates any .glb against documented Roblox UGC &amp; prop specs in ~3 ms.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / GLB · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live · Apify store</span><span class="tc-grade">TDQS A · 4.3</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=web-seo-a11y" target="_blank" rel="noopener" title="3 free page audits / day → $0.02 per page · $0.08 per 5-page batch · check_color_contrast is always free">
+            <span class="tc-flag">Apify live</span><div class="tc-top"><img class="tc-icon" src="assets/brand/icon-web-seo-wcag-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">03</span></div>
+            <h3>Web SEO, OG &amp; WCAG Audit</h3>
+            <p>Zero-browser audit for any public URL: SEO meta, Open Graph, WCAG contrast, broken links.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / page · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live · Apify store</span><span class="tc-grade">TDQS A · 4.4</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=youtube-hook-analyzer" target="_blank" rel="noopener" title="3 free single calls / day → $0.02 per video · $0.08 per 5-video batch ($0.016 each)">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-youtube-hook-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">04</span></div>
+            <h3>YouTube &amp; Shorts Hook Analyzer</h3>
+            <p>Transcript + first-3-second hook analysis for any YouTube video or Short, as structured JSON.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / video · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 4.0</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=global-size-converter" target="_blank" rel="noopener" title="3 free lookups / day → $0.02 per lookup · $0.08 per 50-SKU bundle">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-global-size-converter-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">05</span></div>
+            <h3>Global Size Converter</h3>
+            <p>Source-cited clothing, shoe, ring, belt, hat and pet size conversions across 11 tables.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / lookup · $0.08 / 50</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 4.2</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=tastefullyjoy-kitchen" target="_blank" rel="noopener" title="3 free calls / day → $0.02 per call · $0.08 per 5-call kitchen bundle">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-kitchen-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">06</span></div>
+            <h3>TastefullyJOY Kitchen MCP</h3>
+            <p>Deterministic kitchen calculator: non-linear recipe scaling, 5-country cups, appliances, allergens and kimchi salt %.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / call · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 4.1</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=invoice-receipt-qa" target="_blank" rel="noopener" title="3 free calls / day → $0.02 per call · $0.08 per 5-call invoice bundle">
+            <span class="tc-flag">Apify live</span><div class="tc-top"><img class="tc-icon" src="assets/brand/icon-invoice-receipt-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">07</span></div>
+            <h3>Invoice &amp; Receipt QA MCP</h3>
+            <p>Deterministic invoice &amp; receipt QA: Decimal-exact math audit, duplicate charges, fraud screening, field normalization and margin.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / call · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live · Apify store</span><span class="tc-grade">TDQS A · 4.6</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=cs-review-qa" target="_blank" rel="noopener" title="3 free calls / day → $0.02 per call · $0.08 per 5-call CS bundle">
+            <span class="tc-flag">Apify live</span><div class="tc-top"><img class="tc-icon" src="assets/brand/icon-cs-review-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">08</span></div>
+            <h3>CS &amp; Review Safety QA MCP</h3>
+            <p>Deterministic CS reply &amp; review QA: PII, refund promises, spam signals, refund policy, redaction and tone.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / call · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live · Apify store</span><span class="tc-grade">TDQS A · 4.6</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-ugc-policy" target="_blank" rel="noopener" title="3 free calls / day → $0.02 per call · $0.08 per 5-call Roblox UGC pre-upload policy bundle">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-roblox-ugc-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">09</span></div>
+            <h3>Roblox UGC Policy QA MCP</h3>
+            <p>Deterministic Roblox UGC pre-upload policy QA: metadata, attachment names, texture policy, rejection triage and Robux net.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / call · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 4.5</span></div>
+          </a>
+          <a class="tool-card" href="https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=grain-woodworking" target="_blank" rel="noopener" title="3 free calls / day → $0.02 per call · $0.08 per 5-call woodworking bundle">
+            <div class="tc-top"><img class="tc-icon" src="assets/brand/icon-grain-woodworking-96.webp" alt="" width="34" height="34" loading="lazy"><span class="tc-num">10</span></div>
+            <h3>Grain by Joy Woodworking MCP</h3>
+            <p>Deterministic woodworking calculator: lumber sizes, board feet, wood glossary, screw/pilot sizes and sandpaper grit.</p>
+            <p class="tc-price mono">3 free/day → $0.02 / call · $0.08 / 5</p>
+            <div class="tc-foot"><span class="tc-status"><i></i>Live</span><span class="tc-grade">TDQS A · 4.6</span></div>
+          </a>
+        </div>
+
+        <div class="tools-foot" data-reveal>
+          <p><b>3 free calls a day</b> on every server, then $0.02 / call or $0.08 per 5-call bundle. Payment enforcement is not wired on the direct endpoints yet — the paid checkout that is live today is the <b>Apify Store</b> shelf below, where four QA engines run as pay-per-event Actors.</p>
+          <a class="btn btn--ghost btn--sm" href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener">Open the Tool Hub <span class="ar" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03 · DOWNLOADS ================= -->
+    <section class="section" id="downloads" aria-labelledby="downloads-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>03</b><i></i><span>Downloads</span></div>
+            <h2 class="sec-title" id="downloads-title">Free agent skills, straight from the bench.</h2>
+            <p class="sec-lead">MIT-licensed <span class="mono">SKILL.md</span> packs, each verified against the live servers. Drop them into Claude Code, Cursor, Codex or any agent that reads Agent Skills.</p>
+          </div>
+          <div class="sh-side"><span class="sh-index">03</span></div>
+        </div>
+
+        <div class="downloads-grid">
+          <article class="dl-card" id="download-reply-guard" data-reveal>
+            <div class="dl-top"><span class="dl-type">MD</span><span class="tag"><span class="dot"></span>Verified 34/34</span></div>
+            <div><h3>reply-guard</h3><div class="dl-sub">Pre-send gate · customer replies</div></div>
+            <p>Catches PII leaks, unauthorized refund promises and hostile tone before a reply is sent — then rewrites it with a one-line QA receipt. English &amp; Korean triggers.</p>
+            <div class="dl-meta"><span class="tag">Agent Skill</span><span class="tag">MIT</span><span class="tag">EN · KO</span></div>
+            <div class="dl-foot">
+              <a class="btn btn--lilac btn--sm" href="downloads/reply-guard-SKILL.md" download="reply-guard-SKILL.md">Download SKILL.md <span class="ar" aria-hidden="true">↓</span></a>
+              <span class="dl-size">17.9 KB</span>
+            </div>
+          </article>
+
+          <article class="dl-card" id="download-invoice-guard" data-reveal>
+            <div class="dl-top"><span class="dl-type">MD</span><span class="tag"><span class="dot"></span>Verified 33/33</span></div>
+            <div><h3>invoice-guard</h3><div class="dl-sub">Pre-pay gate · invoices &amp; receipts</div></div>
+            <p>Decimal-exact math audit, duplicate charges, phishing red flags and margin checks before money moves. Fail-closed <span class="mono">strict: true</span> mode included.</p>
+            <div class="dl-meta"><span class="tag">Agent Skill</span><span class="tag">MIT</span><span class="tag">EN · KO</span></div>
+            <div class="dl-foot">
+              <a class="btn btn--lilac btn--sm" href="downloads/invoice-guard-SKILL.md" download="invoice-guard-SKILL.md">Download SKILL.md <span class="ar" aria-hidden="true">↓</span></a>
+              <span class="dl-size">24.0 KB</span>
+            </div>
+          </article>
+
+          <article class="dl-card" id="download-ship-check" data-reveal>
+            <div class="dl-top"><span class="dl-type">MD</span><span class="tag"><span class="dot"></span>Verified 32/32</span></div>
+            <div><h3>ship-check</h3><div class="dl-sub">Pre-ship gate · web pages</div></div>
+            <p>SEO meta, Open Graph, JSON-LD, WCAG contrast, alt text and broken links on any public URL — with copy-paste fixes and an honest unverified list.</p>
+            <div class="dl-meta"><span class="tag">Agent Skill</span><span class="tag">MIT</span><span class="tag">EN · KO</span></div>
+            <div class="dl-foot">
+              <a class="btn btn--lilac btn--sm" href="downloads/ship-check-SKILL.md" download="ship-check-SKILL.md">Download SKILL.md <span class="ar" aria-hidden="true">↓</span></a>
+              <span class="dl-size">20.4 KB</span>
+            </div>
+          </article>
+
+          <article class="dl-card" id="download-sample-receipt" data-reveal>
+            <div class="dl-top"><span class="dl-type">JSON</span><span class="tag"><span class="dot"></span>Live receipt</span></div>
+            <div><h3>Sample receipt</h3><div class="dl-sub">invoice-guard · clean pass (KO)</div></div>
+            <p>A real clean-pass receipt from a live Korean sales quote: normalize ok 100, invoice math pass 100/100, margin healthy 100. Synthetic data only — no PII.</p>
+            <div class="dl-meta"><span class="tag">Receipt</span><span class="tag">Synthetic</span><span class="tag">KO</span></div>
+            <div class="dl-foot">
+              <a class="btn btn--ghost btn--sm" href="downloads/sample-receipt-invoice-guard-ko.json" download="sample-receipt-invoice-guard-ko.json">Download JSON <span class="ar" aria-hidden="true">↓</span></a>
+              <span class="dl-size">16.1 KB</span>
+            </div>
+          </article>
+
+          <article class="dl-card dl-card--soon" id="download-pro-packs" data-reveal>
+            <div class="dl-top"><span class="dl-type">PRO</span><span class="tag">Coming soon</span></div>
+            <div><h3>Pro packs</h3><div class="dl-sub">Deeper checklists · bundled skills</div></div>
+            <p>Larger skill packs, team checklists and bundle templates are planned for later. Nothing to buy yet — the free drops stay free.</p>
+            <div class="dl-foot"><span class="dl-size">Reserved slot · no checkout</span></div>
+          </article>
+        </div>
+
+        <div class="downloads-note" data-reveal>
+          <span>Core server code stays private — the skills call the public MCP endpoints.</span>
+          <span>Every file is scanned for PII before publishing.</span>
+          <span><a class="link-u" href="https://github.com/imloveleejoy-code/joyleestudio-agent-skills" target="_blank" rel="noopener">More on GitHub ↗</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 · STORE ================= -->
+    <section class="section" id="store" aria-labelledby="store-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>04</b><i></i><span>Store shelf</span></div>
+            <h2 class="sec-title" id="store-title">Paid only where it earns its keep.</h2>
+            <p class="sec-lead">Four Apify Store actors charge per event and the album streams on DistroKid. No subscriptions, no paid directories, and the free MCP tier stays free.</p>
+          </div>
+          <div class="sh-side"><span class="sh-index">04</span></div>
+        </div>
+
+        <div class="store-grid">
+          <article class="store-card" data-reveal>
+            <span class="st-kind">Apify Store · paid live</span>
+            <h3>Roblox GLB Spec QA</h3>
+            <p>Validate any Roblox <span class="mono">.glb</span> against 9 documented asset types — 4,000-triangle rigid budget, single mesh &amp; material, textures ≤1024, UVs, normals and bounds — in about 2.5 ms.</p>
+            <div class="store-price"><b>$0.02</b><span>per GLB · $0.08 per 5-GLB batch</span></div>
+            <div class="st-foot">
+              <a class="btn btn--lilac btn--sm" href="https://apify.com/joyleestudio/roblox-glb-spec-qa" target="_blank" rel="noopener">Open on Apify <span class="ar" aria-hidden="true">↗</span></a>
+              <span class="st-note">191/191 checks</span>
+            </div>
+          </article>
+
+          <article class="store-card" data-reveal>
+            <span class="st-kind">Apify Store · paid live</span>
+            <h3>Invoice &amp; Receipt QA</h3>
+            <p>Decimal-exact invoice math, duplicate charges, EN/KO fraud screening, field normalization and margin / breakeven — as a pay-per-event Apify Actor for bookkeeping agents.</p>
+            <div class="store-price"><b>$0.02</b><span>per call · $0.08 per 5-call bundle</span></div>
+            <div class="st-foot">
+              <a class="btn btn--lilac btn--sm" href="https://apify.com/joyleestudio/invoice-receipt-qa" target="_blank" rel="noopener">Open on Apify <span class="ar" aria-hidden="true">↗</span></a>
+              <span class="st-note">158/158 tests</span>
+            </div>
+          </article>
+
+          <article class="store-card" data-reveal>
+            <span class="st-kind">Apify Store · paid live</span>
+            <h3>CS &amp; Review Safety QA</h3>
+            <p>Pre-send CS reply audit, review spam signals, refund eligibility, PII redaction and tone / brand checks — as a pay-per-event Apify Actor for support and e-commerce agents.</p>
+            <div class="store-price"><b>$0.02</b><span>per call · $0.08 per 5-call bundle</span></div>
+            <div class="st-foot">
+              <a class="btn btn--lilac btn--sm" href="https://apify.com/joyleestudio/cs-review-qa" target="_blank" rel="noopener">Open on Apify <span class="ar" aria-hidden="true">↗</span></a>
+              <span class="st-note">206/206 tests</span>
+            </div>
+          </article>
+
+          <article class="store-card" data-reveal>
+            <span class="st-kind">Apify Store · paid live</span>
+            <h3>Web SEO, OG &amp; WCAG Audit</h3>
+            <p>Zero-browser audit of one public URL — SEO meta, Open Graph, JSON-LD, WCAG 2.1 contrast, alt text, form labels and up to 20 broken links — as a pay-per-event Apify Actor.</p>
+            <div class="store-price"><b>$0.02</b><span>per page · $0.08 per 5-page batch</span></div>
+            <div class="st-foot">
+              <a class="btn btn--lilac btn--sm" href="https://apify.com/joyleestudio/web-seo-a11y" target="_blank" rel="noopener">Open on Apify <span class="ar" aria-hidden="true">↗</span></a>
+              <span class="st-note">230/230 tests</span>
+            </div>
+          </article>
+
+          <article class="store-card" data-reveal>
+            <span class="st-kind">DistroKid · music</span>
+            <h3>Dark Fantasy Game Theme — Cathedral of Shadows</h3>
+            <p>A five-track dark-fantasy game theme by Joyleestudio — an independent release distributed through DistroKid, submitted at $0 upfront.</p>
+            <div class="store-price"><b>5</b><span>tracks · album · Joyleestudio</span></div>
+            <div class="st-foot">
+              <a class="btn btn--ghost btn--sm" href="https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows" target="_blank" rel="noopener">Listen to the album <span class="ar" aria-hidden="true">↗</span></a>
+              <span class="st-note">2026</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="store-secondary" data-reveal>
+          <span><b>All four Apify actors</b> — $0.02 single check · $0.08 per 5-call batch <span class="tag is-lilac">Paid live</span></span>
+          <span><b>Free MCP tier</b> — 3 calls a day on every endpoint <span class="tag">MCP live</span></span>
+          <span><b>Pro packs</b> — coming soon <span class="tag">No checkout yet</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05 · JOURNAL ================= -->
+    <section class="section" id="journal" aria-labelledby="journal-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>05</b><i></i><span>Journal · build in public</span></div>
+            <h2 class="sec-title" id="journal-title">Notes from the build, bugs included.</h2>
+            <p class="sec-lead">Engineering notes written in the open — what shipped, what broke, and the numbers that didn't work. Every post is real HTML, indexed for readers and AI agents alike.</p>
+          </div>
+          <div class="sh-side"><span class="sh-index">05</span></div>
+        </div>
+
+        <div class="journal-grid">
+          <a class="post-card is-feature" href="blog/pricing-metadata-sse-bug.html" data-reveal>
+            <span class="pc-idx" aria-hidden="true">001</span>
+            <div class="pc-meta"><span>Debugging</span><span class="sep"></span><span>2026-12-22</span><span class="sep"></span><span>5 min read</span></div>
+            <h3>The One-Word Bug That Fooled a 6,400-Star MCP Directory CI</h3>
+            <p>Our pull request came back <span class="mono">endpoint-unreachable</span> — even though the endpoint answered HTTP 200. The culprit lived inside one word: "metadata" contains "data:", and the CI took it for a Server-Sent Event.</p>
+            <div class="pc-foot"><span class="pc-read">Read the note <span class="ar" aria-hidden="true">→</span></span><span class="pc-min">PR #9827–#9829</span></div>
+          </a>
+
+          <a class="post-card" href="blog/ten-deterministic-mcps-zero-dollars.html" data-reveal>
+            <span class="pc-idx" aria-hidden="true">002</span>
+            <div class="pc-meta"><span>Build in public</span><span class="sep"></span><span>2026-12-22</span><span class="sep"></span><span>6 min read</span></div>
+            <h3>Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn't</h3>
+            <p>Ten live MCP servers, two registries at 10/10 and a $0 bill — plus 50-second cold starts, a free-tier cap at five listings, and the paid directories we deliberately skipped.</p>
+            <div class="pc-foot"><span class="pc-read">Read the note <span class="ar" aria-hidden="true">→</span></span><span class="pc-min">10 / 100 tools</span></div>
+          </a>
+
+          <a class="post-card" href="blog/posters-vs-agent-seo.html" data-reveal>
+            <span class="pc-idx" aria-hidden="true">003</span>
+            <div class="pc-meta"><span>Agent SEO</span><span class="sep"></span><span>2026-12-22</span><span class="sep"></span><span>6 min read</span></div>
+            <h3>Why Pretty Posters Weren't Enough — Pivoting to Agent SEO</h3>
+            <p>We made three museum-grade receipt posters, then asked the blunt question: does this actually market anything? The answer was to write for the reader without eyes — llms.txt, SKILL.md and .well-known/mcp.json.</p>
+            <div class="pc-foot"><span class="pc-read">Read the note <span class="ar" aria-hidden="true">→</span></span><span class="pc-min">The Receipt Museum</span></div>
+          </a>
+        </div>
+
+        <div class="journal-foot" data-reveal>
+          <a href="blog/">All notes <span aria-hidden="true">→</span></a>
+          <a href="rss.xml">RSS feed <span aria-hidden="true">↗</span></a>
+          <a href="llms.txt">llms.txt <span aria-hidden="true">↗</span></a>
+          <span class="mono">Updated 2026-12-22 · HST</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 · STUDIO ================= -->
+    <section class="section" id="studio" aria-labelledby="studio-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="sh-main">
+            <div class="kicker"><b>06</b><i></i><span>Studio</span></div>
+            <h2 class="sec-title" id="studio-title">The studio behind the vitrine.</h2>
+          </div>
+          <div class="sh-side"><span class="sh-index">06</span></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <h3 class="statement" style="margin-top:0">A one-person studio, run like a <em>workshop</em>.</h3>
+            <p>Joyleestudio is Joy — a carpenter and independent builder based in Hawaii. The studio builds practical, deterministic tools and digital assets the way a good jig is built: measured twice, cut once, and checked with a receipt before anything ships.</p>
+            <p>Everything here started at a $0 bootstrap budget. Core server code stays private; the skills, documentation and discovery files are public so agents and developers can pick them up without asking.</p>
+            <p>The journal is written in the open — including the bugs, the cold starts and the numbers that didn't work.</p>
+            <dl class="principles">
+              <div><dt>Deterministic over clever</dt><dd>Same input, same receipt — no LLM in the loop.</dd></div>
+              <div><dt>Receipts over claims</dt><dd>Verdict, score and an explicit unverified list on every check.</dd></div>
+              <div><dt>$0 until it earns</dt><dd>No paid directories, ads or subscriptions before revenue.</dd></div>
+              <div><dt>Private core, open docs</dt><dd>Proprietary engines; MIT skills and public discovery files.</dd></div>
+            </dl>
+          </div>
+
+          <aside class="studio-card" aria-label="Studio card" data-reveal>
+            <div class="sc-id">
+              <img src="assets/brand/logo-master-frosted-lilac-256.png" alt="Joyleestudio emblem — frosted lilac prism with two glossy eyes" width="56" height="56">
+              <div><b>Joyleestudio</b><span>Independent studio · est. 2026</span></div>
+            </div>
+            <dl>
+              <dt>Founder</dt><dd>Joy — carpenter &amp; builder</dd>
+              <dt>Base</dt><dd>Hawaii, United States</dd>
+              <dt>Focus</dt><dd>Deterministic MCP · Agent skills · Game audio</dd>
+              <dt>Budget</dt><dd class="mono">$0 bootstrap</dd>
+              <dt>Roadmap</dt><dd>100 tools by Jan 31, 2027 — 10 / 100</dd>
+            </dl>
+            <div class="sc-chips">
+              <span class="tag is-lilac">MCP Registry 10/10</span>
+              <span class="tag is-lilac">Glama 10/10 Healthy</span>
+              <span class="tag">TDQS grade A</span>
+              <span class="tag">MCPize 5 live</span>
+              <span class="tag">Apify Store 4 paid live</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="./" aria-label="Joyleestudio — home">
+            <img src="assets/brand/icon-studio-emblem-256.webp" alt="" width="28" height="28">
+            <span class="wm-name">Joyleestudio</span>
+          </a>
+          <p>Deterministic tools, agent skills and game sound from an independent studio in Hawaii. Built by hand at a $0 bootstrap budget.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#vitrine">Vitrine</a></li>
+            <li><a href="#tools">MCP servers</a></li>
+            <li><a href="#downloads">Downloads</a></li>
+            <li><a href="#store">Store shelf</a></li>
+            <li><a href="blog/">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Discovery files</h4>
+          <ul>
+            <li><a href="llms.txt">llms.txt</a></li>
+            <li><a href="rss.xml">rss.xml</a></li>
+            <li><a href="sitemap.xml">sitemap.xml</a></li>
+            <li><a href="robots.txt">robots.txt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col is-last">
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener">Tool Hub ↗</a></li>
+            <li><a href="https://imloveleejoy-code.github.io/joyleestudio-agent-skills/" target="_blank" rel="noopener">Agent skills docs ↗</a></li>
+            <li><a href="https://apify.com/joyleestudio" target="_blank" rel="noopener">Apify Store ↗</a></li>
+            <li><a href="https://github.com/imloveleejoy-code/joyleestudio-agent-skills" target="_blank" rel="noopener">GitHub ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Joyleestudio. Built by hand, hosted for $0 on GitHub Pages.</span>
+        <span class="mono">No trackers · no cookies · no external requests</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Artifact inspector drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-scrim" id="drawer-scrim"></div>
+    <aside class="drawer-panel" aria-label="Artifact inspector">
+      <div class="drawer-head">
+        <span class="d-eyebrow" id="drawer-eyebrow">Artifact</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close inspector">✕</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+    </aside>
+  </div>
+
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/fallback.js" defer></script>
+  <script type="module" src="assets/js/studio-scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+# Joyleestudio — Studio Showcase & Journal
+
+> Joyleestudio is the independent studio of Joy — a carpenter and indie builder in Hawaii shipping deterministic MCP servers, drop-in Agent Skills, JSON-receipt QA tools and game music at a $0 bootstrap budget. Every check ends in a compact JSON receipt: pass, needs_fix, or an honest unverified list. Status verified 2026-12-22 HST.
+
+Site: https://imloveleejoy-code.github.io/joyleestudio/
+Journal: https://imloveleejoy-code.github.io/joyleestudio/blog/
+RSS 2.0 feed: https://imloveleejoy-code.github.io/joyleestudio/rss.xml
+Sitemap: https://imloveleejoy-code.github.io/joyleestudio/sitemap.xml
+Tool Hub (live MCP catalog): https://imloveleejoy-code.github.io/joyleestudio-tools/
+Public Agent-SEO docs & skills: https://imloveleejoy-code.github.io/joyleestudio-agent-skills/
+Machine-readable tool catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
+
+## What the studio makes
+
+- **10 live deterministic MCP servers** — stateless Streamable-HTTP JSON-RPC 2.0, no LLM in the loop, 3 free calls/day each, then $0.02/call or $0.08 per 5-call bundle. Schema v1.1 with tool annotations, outputSchema, input examples, `/llms.txt` and `/.well-known/mcp/server-card.json` on every server.
+- **3 MIT Agent Skills** — `reply-guard`, `invoice-guard`, `ship-check`: drop-in `SKILL.md` pre-send / pre-pay / pre-ship gates verified against the live servers (34/34, 33/33 and 32/32 checks).
+- **The Receipt Museum** — compact JSON receipts as a visual language: verdict, 0–100 score, rule_ids, fix_summary and an explicit `unverified` list.
+- **Music** — *Dark Fantasy Game Theme — Cathedral of Shadows* (5 tracks), an independent release on DistroKid.
+
+## Live MCP servers (10)
+
+- **Invoice & Receipt QA** — Decimal-exact invoice math, duplicate charges, EN/KO fraud screening, field normalization, margin/breakeven · 158/158 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=invoice-receipt-qa · Apify Store (paid live): https://apify.com/joyleestudio/invoice-receipt-qa
+- **CS & Review Safety QA** — pre-send CS reply audit (PII, refund promises, tone), review spam signals, refund eligibility, PII redaction, tone/brand checks · 206/206 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=cs-review-qa · Apify Store (paid live): https://apify.com/joyleestudio/cs-review-qa
+- **Web SEO, OG & WCAG Audit** — zero-browser audit of one public URL: SEO meta, Open Graph/Twitter, JSON-LD, WCAG 2.1 literal contrast, alt text, form labels, up to 20 broken links · 230/230 tests + 4/4 live · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=web-seo-a11y · Apify Store (paid live): https://apify.com/joyleestudio/web-seo-a11y
+- **Roblox GLB Spec QA** — validates any `.glb` against 9 documented asset types in ~2.5 ms (4,000-triangle rigid budget, single mesh & material, textures ≤1024, UVs, bounds) · 191/191 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-glb-spec-qa · Apify Store (paid live): https://apify.com/joyleestudio/roblox-glb-spec-qa
+- **Roblox UGC Policy QA** — pre-upload metadata policy, attachment names, texture policy, rejection triage, Robux net · 224/224 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=roblox-ugc-policy
+- **Completion Receipt QA** — pre-release image & asset QA with a 100-point deterministic receipt · 53/53 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=completion-receipt-qa
+- **YouTube & Shorts Hook Analyzer** — deduped transcript, `hook_3s` / `hook_10s`, EN/KO pattern tags, 0–100 hook score · 230/230 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=youtube-hook-analyzer
+- **Global Size Converter** — exact-row clothing, shoe, ring, belt, hat and pet size lookups (11 tables · 150 rows · 30 sources) · 109/109 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=global-size-converter
+- **TastefullyJOY Kitchen MCP** — non-linear recipe scaling, 5-country cups, appliance and allergen checks, kimchi salt % · 110/110 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=tastefullyjoy-kitchen
+- **Grain by Joy Woodworking MCP** — mm ↔ fractional inch, board feet, lumber lookup, 60-term glossary, hardware/pilot holes, sandpaper grit · 164/164 tests · https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=grain-woodworking
+
+## Free downloads (MIT)
+
+- [reply-guard — SKILL.md](https://imloveleejoy-code.github.io/joyleestudio/downloads/reply-guard-SKILL.md) — pre-send safety gate for customer replies and review responses (EN & KO). Verified 34/34.
+- [invoice-guard — SKILL.md](https://imloveleejoy-code.github.io/joyleestudio/downloads/invoice-guard-SKILL.md) — pre-pay gate for invoices, receipts, quotes and vendor payment requests (EN & KO). Verified 33/33.
+- [ship-check — SKILL.md](https://imloveleejoy-code.github.io/joyleestudio/downloads/ship-check-SKILL.md) — pre-ship gate for web pages: SEO, Open Graph, WCAG contrast, alt text, broken links. Verified 32/32.
+- [Sample JSON receipt — invoice-guard, clean pass (KO)](https://imloveleejoy-code.github.io/joyleestudio/downloads/sample-receipt-invoice-guard-ko.json) — a real live receipt from a Korean sales quote (synthetic data only).
+
+## Paid (live checkout)
+
+- Apify Store · **Roblox GLB Spec QA** — $0.02 / GLB · $0.08 per 5-GLB batch — https://apify.com/joyleestudio/roblox-glb-spec-qa
+- Apify Store · **Invoice & Receipt QA** — $0.02 / call · $0.08 per 5-call bundle — https://apify.com/joyleestudio/invoice-receipt-qa
+- Apify Store · **CS & Review Safety QA** — $0.02 / call · $0.08 per 5-call bundle — https://apify.com/joyleestudio/cs-review-qa
+- Apify Store · **Web SEO, OG & WCAG Audit** — $0.02 / page · $0.08 per 5-page batch — https://apify.com/joyleestudio/web-seo-a11y
+- Pro packs — coming soon. Nothing to buy yet.
+- Music · **Dark Fantasy Game Theme — Cathedral of Shadows** — https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows
+
+## Journal (build in public)
+
+<!-- JOURNAL:START -->
+- [The One-Word Bug That Fooled a 6,400-Star MCP Directory CI](https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html) — Debugging · 2026-12-22 · 5 min. Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: "metadata" contains "data:", and the CI took it for a Server-Sent Event.
+- [Shipping 10 Deterministic MCP Servers at $0: What Worked and What Didn't](https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html) — Build in public · 2026-12-22 · 6 min. Ten live MCP servers in two days, 10/10 active on the Official MCP Registry and 10/10 healthy on Glama with TDQS grade A — plus 50-second cold starts, a free tier that caps at five listings, and the paid directories we skipped.
+- [Why Pretty Posters Weren't Enough — Pivoting to Agent SEO (llms.txt, SKILL.md & .well-known/mcp.json)](https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html) — Agent SEO · 2026-12-22 · 6 min. We made three museum-grade receipt posters, then asked whether they could actually bring customers. The answer was to write for the reader without eyes: llms.txt, SKILL.md and .well-known/mcp.json.
+- [Journal index](https://imloveleejoy-code.github.io/joyleestudio/blog/) · [RSS 2.0 feed](https://imloveleejoy-code.github.io/joyleestudio/rss.xml)
+<!-- JOURNAL:END -->
+
+## Verification snapshot (2026-12-22 HST)
+
+- Official MCP Registry: 10/10 Active, v1.0.0, `io.github.imloveleejoy-code/*`
+- Glama: 10/10 connectors Healthy · ownership verified · uptime 100.0% · TDQS grade A (3.9–4.6 / 5.0)
+- MCPize: 5 live (3 marketplace-listed · 2 direct link with marketplace review pending)
+- Apify Store: 4 paid live (Roblox GLB Spec QA · Invoice & Receipt QA · CS & Review Safety QA · Web SEO, OG & WCAG Audit)
+- Roadmap: 100 tools by 2027-01-31 — 10 / 100 today
+- Bootstrap budget: $0 — no paid directories, no ads, no subscriptions
+
+## Optional
+
+- [Public Agent-SEO repository](https://github.com/imloveleejoy-code/joyleestudio-agent-skills) — 29 files, docs & skills only; core server code stays private.
+- [GitHub profile](https://github.com/imloveleejoy-code) · Questions and corrections are welcome as issues on the public docs repository.

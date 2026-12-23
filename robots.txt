@@ -1,0 +1,10 @@
+# Joyleestudio — all crawlers welcome (including AI agents)
+User-agent: *
+Allow: /
+
+# Discovery files for agents and search engines
+# llms.txt   https://imloveleejoy-code.github.io/joyleestudio/llms.txt
+# sitemap    https://imloveleejoy-code.github.io/joyleestudio/sitemap.xml
+# rss        https://imloveleejoy-code.github.io/joyleestudio/rss.xml
+
+Sitemap: https://imloveleejoy-code.github.io/joyleestudio/sitemap.xml
