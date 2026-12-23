@@ -1,0 +1,7 @@
+Fonts in this folder and their licenses:
+- Inter-Variable.ttf — Copyright 2020 The Inter Project Authors — SIL Open Font License 1.1 (see OFL-Inter.txt)
+- jetbrains-mono-500.ttf, jetbrains-mono-700.ttf — JetBrains Mono — SIL Open Font License 1.1
+- barlow-condensed-700.ttf, barlow-condensed-800.ttf — Barlow Condensed — SIL Open Font License 1.1
+
+All three font families are distributed under the SIL Open Font License, Version 1.1
+(https://scripts.sil.org/OFL). They are self-hosted here with zero external font requests.
