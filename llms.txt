@@ -1,6 +1,6 @@
-# MCPlix — Studio Showcase & Journal
+# MCPLIX — Studio Showcase & Journal
 
-> MCPlix is the independent studio of Joy — a carpenter and indie builder in Hawaii shipping deterministic MCP servers, drop-in Agent Skills, JSON-receipt QA tools and game music at a $0 bootstrap budget. Every check ends in a compact JSON receipt: pass, needs_fix, or an honest unverified list. Status verified 2026-12-22 HST.
+> MCPLIX is the independent studio of Joy — a carpenter and indie builder in Hawaii shipping deterministic MCP servers, drop-in Agent Skills, JSON-receipt QA tools and game music at a $0 bootstrap budget. Every check ends in a compact JSON receipt: pass, needs_fix, or an honest unverified list. Status verified 2026-12-22 HST.
 
 Site: https://imloveleejoy-code.github.io/joyleestudio/
 Journal: https://imloveleejoy-code.github.io/joyleestudio/blog/

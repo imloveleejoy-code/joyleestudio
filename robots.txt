@@ -1,4 +1,4 @@
-# MCPlix — all crawlers welcome (including AI agents)
+# MCPLIX — all crawlers welcome (including AI agents)
 User-agent: *
 Allow: /
 
