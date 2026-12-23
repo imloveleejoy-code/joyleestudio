@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MCPLIX">
+  <defs>
+    <linearGradient id="mcplix-lilac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D3D9FF"/>
+      <stop offset="0.55" stop-color="#BCC3FB"/>
+      <stop offset="1" stop-color="#A3ADF0"/>
+    </linearGradient>
+    <linearGradient id="mcplix-plate" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F5F6FC"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-12.7 32 32)">
+    <rect x="8.4" y="8.4" width="44" height="44" rx="6.6" fill="url(#mcplix-lilac)"/>
+    <rect x="10.2" y="10.2" width="44" height="44" rx="6.6" fill="url(#mcplix-plate)"/>
+    <path d="M23.4 24.1 L31.7 32.1 L40.5 23.9 L40.5 40.3 L23.6 40.5 Z" fill="#0A0B0F" stroke="#0A0B0F" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+</svg>
