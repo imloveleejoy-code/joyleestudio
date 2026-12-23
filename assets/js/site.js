@@ -1,4 +1,4 @@
-/* Joyleestudio Studio — shared UI (drawer, chips, reveal, scroll progress, fallback watchdog) */
+/* MCPlix Studio — shared UI (drawer, chips, reveal, scroll progress, fallback watchdog) */
 (function () {
   'use strict';
 
@@ -78,7 +78,7 @@
     html += '<h2 class="d-title" id="drawer-title">' + (titleEl ? titleEl.innerHTML : '') + '</h2>';
     if (subEl) html += '<div class="d-sub">' + subEl.innerHTML + '</div>';
     html += detailEl ? detailEl.innerHTML : '';
-    html += '<div class="d-foot">Joyleestudio · independent studio · 2026</div>';
+    html += '<div class="d-foot">MCPlix · independent studio · 2026</div>';
     drawerBody.innerHTML = html;
 
     // style the cloned links as drawer action buttons
@@ -132,6 +132,89 @@
       else if (!ev.shiftKey && doc.activeElement === last) { ev.preventDefault(); first.focus(); }
     }
   });
+
+  /* ---------- compatibility banner: wordmark -> inline standard MCP config ---------- */
+  var compatClients = [].slice.call(doc.querySelectorAll('[data-compat-client]'));
+  var compatPanel = doc.getElementById('compat-panel');
+  var compatClientLabel = doc.getElementById('compat-panel-client');
+  var compatCloseBtn = doc.getElementById('compat-close');
+  var compatCopyBtn = doc.getElementById('compat-copy');
+  var compatCode = doc.getElementById('compat-code');
+  var compatActive = null;
+  var compatActiveBtn = null;
+
+  function closeCompat() {
+    compatActive = null;
+    compatActiveBtn = null;
+    if (compatPanel) compatPanel.hidden = true;
+    compatClients.forEach(function (b) {
+      b.setAttribute('aria-expanded', 'false');
+      b.classList.remove('is-active');
+    });
+  }
+
+  function openCompat(btn) {
+    if (!compatPanel) return;
+    compatActive = btn.getAttribute('data-compat-client');
+    compatActiveBtn = btn;
+    compatClients.forEach(function (b) {
+      var on = b === btn;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      b.classList.toggle('is-active', on);
+    });
+    if (compatClientLabel) compatClientLabel.textContent = btn.textContent.trim();
+    compatPanel.hidden = false;
+  }
+
+  if (compatClients.length && compatPanel) {
+    compatClients.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (compatActive === btn.getAttribute('data-compat-client')) closeCompat();
+        else openCompat(btn);
+      });
+    });
+    if (compatCloseBtn) compatCloseBtn.addEventListener('click', closeCompat);
+    if (compatCopyBtn && compatCode) {
+      compatCopyBtn.addEventListener('click', function () {
+        var text = compatCode.textContent;
+        function done(ok) {
+          if (!ok) return;
+          compatCopyBtn.textContent = 'Copied ✓';
+          compatCopyBtn.classList.add('is-copied');
+          setTimeout(function () {
+            compatCopyBtn.textContent = 'Copy config';
+            compatCopyBtn.classList.remove('is-copied');
+          }, 1700);
+        }
+        function fallbackCopy() {
+          var ta = doc.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-1000px';
+          ta.style.opacity = '0';
+          doc.body.appendChild(ta);
+          ta.select();
+          var ok = false;
+          try { ok = doc.execCommand('copy'); } catch (e) { ok = false; }
+          doc.body.removeChild(ta);
+          done(ok);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { done(true); }, fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+    }
+    doc.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && compatActive) {
+        ev.preventDefault();
+        closeCompat();
+        if (compatActiveBtn) compatActiveBtn.focus();
+      }
+    });
+  }
 
   /* ---------- shared public API ---------- */
   window.JoyleeUI = { openArtifact: openArtifact, closeDrawer: closeDrawer };

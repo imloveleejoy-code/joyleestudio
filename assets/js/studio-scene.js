@@ -1,4 +1,4 @@
-/* Joyleestudio Studio — interactive WebGL vitrine (Three.js r160, vendored locally).
+/* MCPlix Studio — interactive WebGL vitrine (Three.js r160, vendored locally).
    Centerpiece: frosted-lilac rounded-diamond prism (the studio emblem in 3D) with two glossy eyes.
    Orbit: five selectable artifact tiles on pedestals — drag to orbit, hover to highlight, click to inspect.
    Falls back to assets/js/fallback.js (2D canvas) when WebGL, the CDN, or the module fails. */
