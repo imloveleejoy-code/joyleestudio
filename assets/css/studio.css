@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Joyleestudio — Studio Showcase / Journal / Downloads
+   MCPlix — Studio Showcase / Journal / Downloads
    Dark editorial gallery × Swiss grid · obsidian #09090B · frosted lilac #C4B5FD
    Self-hosted fonts, zero external requests, zero frameworks.
    ========================================================================== */
@@ -559,6 +559,50 @@ body.drawer-open{overflow:hidden}
 .js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s var(--ease)}
 .js [data-reveal].is-in{opacity:1;transform:none}
 
+/* ---------- Compatibility (Works wherever your agents do) ---------- */
+.compat{padding:clamp(34px,4.2vw,54px) 0 clamp(30px,3.4vw,44px)}
+.compat-band{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px 36px;padding:clamp(20px,2.2vw,26px) clamp(18px,2.2vw,28px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(196,181,253,.06),transparent 70%),rgba(15,15,19,.72)}
+.compat-head{min-width:0}
+.compat-kicker{display:block;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.17em;text-transform:uppercase;color:var(--lilac);margin-bottom:8px}
+.compat-title{font-size:clamp(1.25rem,1.8vw,1.55rem);line-height:1.2;letter-spacing:-.02em;font-weight:600;color:var(--text)}
+.compat-sub{margin-top:6px;max-width:58ch;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.compat-list{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px 0;list-style:none}
+.compat-list li{display:inline-flex;align-items:center}
+.compat-list li+li::before{content:"";width:3px;height:3px;margin:0 3px;border-radius:50%;background:var(--faint);opacity:.6}
+.compat-client{display:inline-flex;align-items:center;height:34px;padding:0 12px;border:1px solid transparent;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.012em;color:var(--text-2);transition:color .2s,background .2s,border-color .2s}
+.compat-client:hover{color:var(--text);background:rgba(255,255,255,.05);border-color:var(--line-2)}
+.compat-client[aria-expanded="true"]{color:#fff;background:var(--lilac-soft);border-color:var(--lilac-line)}
+.compat-panel{grid-column:1/-1;min-width:0;padding:16px 18px 14px;border:1px solid var(--line-2);border-radius:14px;background:rgba(9,9,11,.86)}
+.compat-panel[hidden]{display:none}
+.compat-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.compat-panel-title{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;min-width:0;font-size:13.5px;font-weight:600;color:var(--text)}
+.compat-panel-title span:last-child{font-weight:500;color:var(--text-2)}
+.compat-panel-sep{color:var(--faint)}
+.compat-close{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;border:1px solid var(--line-2);color:var(--muted);transition:color .2s,background .2s}
+.compat-close:hover{color:#fff;background:rgba(255,255,255,.06)}
+.compat-code-wrap{position:relative;min-width:0}
+.compat-copy{position:absolute;top:10px;right:10px;z-index:1;padding:5px 10px;border-radius:8px;border:1px solid var(--line-2);background:rgba(20,20,26,.94);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.02em;color:var(--text-2);transition:background .2s,color .2s}
+.compat-copy:hover{background:#262633;color:#fff}
+.compat-copy.is-copied{color:var(--ok);border-color:rgba(110,231,168,.4)}
+.compat-pre{margin:0;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:14px 110px 14px 16px;border:1px solid var(--line);border-radius:10px;background:rgba(5,5,8,.72);font-family:var(--mono);font-size:12.5px;line-height:1.65;color:#DCDCF0;white-space:pre}
+.compat-note{margin:10px 0 0;font-size:12px;line-height:1.55;color:var(--muted)}
+
+@media (max-width:860px){
+  .compat-band{grid-template-columns:minmax(0,1fr);gap:12px}
+  .compat-list{justify-content:flex-start}
+}
+@media (max-width:680px){
+  .compat{padding:28px 0 26px}
+  .compat-band{padding:18px 16px;border-radius:14px}
+  .compat-list{gap:4px 2px}
+  .compat-list li+li::before{display:none}
+  .compat-client{height:32px;padding:0 9px;font-size:14px}
+  .compat-panel{padding:14px 12px 12px}
+  .compat-pre{padding:12px 12px;padding-top:46px;font-size:11.5px}
+  .compat-copy{top:8px;right:8px}
+}
+
+/* ---------- Responsive ---------- */
 /* ---------- Responsive ---------- */
 @media (max-width:1180px){
   .vitrine{grid-template-columns:repeat(3,minmax(0,1fr))}
