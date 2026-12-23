@@ -1,4 +1,4 @@
-/* MCPlix Studio — 2D Canvas fallback vitrine.
+/* MCPLIX Studio — 2D Canvas fallback vitrine.
    Used when WebGL is unavailable, three.js cannot load, or ?render=2d is requested.
    Draws the signature frosted-lilac prism (with the two glossy studio eyes) and five
    orbiting artifact tiles on a plain 2D canvas — no dependencies, DPR capped at 2. */

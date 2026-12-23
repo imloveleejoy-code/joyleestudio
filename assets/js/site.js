@@ -1,4 +1,4 @@
-/* MCPlix Studio — shared UI (drawer, chips, reveal, scroll progress, fallback watchdog) */
+/* MCPLIX Studio — shared UI (drawer, chips, reveal, scroll progress, fallback watchdog) */
 (function () {
   'use strict';
 
@@ -78,7 +78,7 @@
     html += '<h2 class="d-title" id="drawer-title">' + (titleEl ? titleEl.innerHTML : '') + '</h2>';
     if (subEl) html += '<div class="d-sub">' + subEl.innerHTML + '</div>';
     html += detailEl ? detailEl.innerHTML : '';
-    html += '<div class="d-foot">MCPlix · independent studio · 2026</div>';
+    html += '<div class="d-foot">MCPLIX · independent studio · 2026</div>';
     drawerBody.innerHTML = html;
 
     // style the cloned links as drawer action buttons
