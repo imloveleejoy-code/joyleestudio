@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MCPlix — Studio Showcase / Journal / Downloads
+   MCPLIX — Studio Showcase / Journal / Downloads
    Dark editorial gallery × Swiss grid · obsidian #09090B · frosted lilac #C4B5FD
    Self-hosted fonts, zero external requests, zero frameworks.
    ========================================================================== */
@@ -113,9 +113,9 @@ ul,ol{margin:0;padding:0;list-style:none}
   border-bottom:1px solid var(--line);
 }
 .site-header .inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.wordmark{display:inline-flex;align-items:center;gap:10px;min-width:0}
-.wordmark img{width:28px;height:28px;border-radius:8px}
-.wordmark .wm-name{font-size:16.5px;font-weight:600;letter-spacing:-.025em}
+.wordmark{display:inline-flex;align-items:center;gap:11px;min-width:0}
+.wordmark img{width:30px;height:30px;flex-shrink:0;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.wordmark .wm-name{font-size:17px;font-weight:800;letter-spacing:.035em}
 .wordmark .wm-tag{
   font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--lilac);
   border:1px solid var(--lilac-line);border-radius:4px;padding:2px 5px;line-height:1;
