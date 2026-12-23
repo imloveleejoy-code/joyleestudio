@@ -1,8 +1,8 @@
 {
   "site_url": "https://imloveleejoy-code.github.io/joyleestudio/",
-  "site_name": "Joyleestudio Journal",
-  "author": "Joy — Joyleestudio",
-  "description": "Build-in-public engineering notes from Joyleestudio — deterministic MCP servers, agent skills and digital assets at a $0 bootstrap budget.",
+  "site_name": "MCPlix Journal",
+  "author": "Joy — MCPlix",
+  "description": "Build-in-public engineering notes from MCPlix — deterministic MCP servers, agent skills and digital assets at a $0 bootstrap budget.",
   "posts": [
     {
       "index": "001",
@@ -18,7 +18,7 @@
       "deck": "A pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200 and passing its own tests. The bug was hiding inside one English word.",
       "keywords": "MCP, awesome-remote-mcp-servers, SSE detection, JSON-RPC, CI debugging, HTTP 200, MCP directory, pull request",
       "meta_short": "PR #9827–#9829",
-      "seo_title": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI — Joyleestudio",
+      "seo_title": "The One-Word Bug That Fooled a 6,400-Star MCP Directory CI — MCPlix",
       "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html"
     },
     {
@@ -35,7 +35,7 @@
       "deck": "Ten live MCP servers in two days, 10/10 active on the Official MCP Registry and 10/10 healthy on Glama with TDQS grade A — and a $0 bill. Here is what worked, what didn't, and the numbers we won't dress up.",
       "keywords": "MCP servers, Official MCP Registry, Glama TDQS, Render Free, Apify Store, MCPize, deterministic tools, indie build, $0 bootstrap",
       "meta_short": "10 / 100 tools",
-      "seo_title": "Shipping 10 Deterministic MCP Servers at $0 — Joyleestudio",
+      "seo_title": "Shipping 10 Deterministic MCP Servers at $0 — MCPlix",
       "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html"
     },
     {
@@ -52,7 +52,7 @@
       "deck": "We made three museum-grade receipt posters. Then we asked whether they could actually bring customers — and pivoted to the reader without eyes.",
       "keywords": "Agent SEO, GEO, llms.txt, SKILL.md, .well-known/mcp.json, JSON-LD, AI agents, The Receipt Museum, posters, indie marketing",
       "meta_short": "The Receipt Museum",
-      "seo_title": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO — Joyleestudio",
+      "seo_title": "Why Pretty Posters Weren't Enough — Pivoting to Agent SEO — MCPlix",
       "url": "https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html"
     }
   ]
