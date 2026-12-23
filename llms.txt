@@ -1,6 +1,6 @@
-# Joyleestudio — Studio Showcase & Journal
+# MCPlix — Studio Showcase & Journal
 
-> Joyleestudio is the independent studio of Joy — a carpenter and indie builder in Hawaii shipping deterministic MCP servers, drop-in Agent Skills, JSON-receipt QA tools and game music at a $0 bootstrap budget. Every check ends in a compact JSON receipt: pass, needs_fix, or an honest unverified list. Status verified 2026-12-22 HST.
+> MCPlix is the independent studio of Joy — a carpenter and indie builder in Hawaii shipping deterministic MCP servers, drop-in Agent Skills, JSON-receipt QA tools and game music at a $0 bootstrap budget. Every check ends in a compact JSON receipt: pass, needs_fix, or an honest unverified list. Status verified 2026-12-22 HST.
 
 Site: https://imloveleejoy-code.github.io/joyleestudio/
 Journal: https://imloveleejoy-code.github.io/joyleestudio/blog/
@@ -15,7 +15,12 @@ Machine-readable tool catalog (JSON): https://imloveleejoy-code.github.io/joylee
 - **10 live deterministic MCP servers** — stateless Streamable-HTTP JSON-RPC 2.0, no LLM in the loop, 3 free calls/day each, then $0.02/call or $0.08 per 5-call bundle. Schema v1.1 with tool annotations, outputSchema, input examples, `/llms.txt` and `/.well-known/mcp/server-card.json` on every server.
 - **3 MIT Agent Skills** — `reply-guard`, `invoice-guard`, `ship-check`: drop-in `SKILL.md` pre-send / pre-pay / pre-ship gates verified against the live servers (34/34, 33/33 and 32/32 checks).
 - **The Receipt Museum** — compact JSON receipts as a visual language: verdict, 0–100 score, rule_ids, fix_summary and an explicit `unverified` list.
-- **Music** — *Dark Fantasy Game Theme — Cathedral of Shadows* (5 tracks), an independent release on DistroKid.
+- **Music** — *Dark Fantasy Game Theme — Cathedral of Shadows* (5 tracks) by the music artist Joyleestudio, an independent release on DistroKid.
+
+## Compatibility
+
+- Works wherever your agents do — Cursor, Claude, ChatGPT, Codex, Windsurf and n8n can all add a server from a URL with the standard Streamable HTTP `mcpServers` config (not a per-client certification).
+- Example config for Invoice & Receipt QA (`https://invoice-receipt-qa-mcp.onrender.com/mcp`): {"mcpServers": {"mcplix-invoice-receipt-qa": {"type": "streamable-http", "url": "https://invoice-receipt-qa-mcp.onrender.com/mcp"}}}
 
 ## Live MCP servers (10)
 
@@ -44,7 +49,7 @@ Machine-readable tool catalog (JSON): https://imloveleejoy-code.github.io/joylee
 - Apify Store · **CS & Review Safety QA** — $0.02 / call · $0.08 per 5-call bundle — https://apify.com/joyleestudio/cs-review-qa
 - Apify Store · **Web SEO, OG & WCAG Audit** — $0.02 / page · $0.08 per 5-page batch — https://apify.com/joyleestudio/web-seo-a11y
 - Pro packs — coming soon. Nothing to buy yet.
-- Music · **Dark Fantasy Game Theme — Cathedral of Shadows** — https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows
+- Music · **Dark Fantasy Game Theme — Cathedral of Shadows** (music artist Joyleestudio) — https://distrokid.com/hyperfollow/joyleestudio/dark-fantasy-game-theme---cathedral-of-shadows
 
 ## Journal (build in public)
 

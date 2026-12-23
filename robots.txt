@@ -1,4 +1,4 @@
-# Joyleestudio — all crawlers welcome (including AI agents)
+# MCPlix — all crawlers welcome (including AI agents)
 User-agent: *
 Allow: /
 

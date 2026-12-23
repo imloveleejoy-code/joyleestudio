@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Joyleestudio Journal</title>
+    <title>MCPlix Journal</title>
     <link>https://imloveleejoy-code.github.io/joyleestudio/blog/</link>
     <atom:link href="https://imloveleejoy-code.github.io/joyleestudio/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Build-in-public engineering notes from Joyleestudio — deterministic MCP servers, agent skills and digital assets at a $0 bootstrap budget.</description>
+    <description>Build-in-public engineering notes from MCPlix — deterministic MCP servers, agent skills and digital assets at a $0 bootstrap budget.</description>
     <language>en-us</language>
-    <copyright>© 2026 Joyleestudio</copyright>
+    <copyright>© 2026 MCPlix</copyright>
     <lastBuildDate>Tue, 22 Dec 2026 09:00:00 -1000</lastBuildDate>
-    <generator>Joyleestudio scripts/add_post.py</generator>
+    <generator>MCPlix scripts/add_post.py</generator>
     <item>
       <title>The One-Word Bug That Fooled a 6,400-Star MCP Directory CI</title>
       <link>https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html</link>
       <guid isPermaLink="true">https://imloveleejoy-code.github.io/joyleestudio/blog/pricing-metadata-sse-bug.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:00:00 -1000</pubDate>
-      <dc:creator>Joy — Joyleestudio</dc:creator>
+      <dc:creator>Joy — MCPlix</dc:creator>
       <category>Debugging</category>
       <description>Our pull request to a 6,400-star MCP directory came back endpoint-unreachable — while the endpoint was answering HTTP 200. The culprit was one English word: &quot;metadata&quot; contains &quot;data:&quot;, and the CI took it for a Server-Sent Event.</description>
     </item>
@@ -23,7 +23,7 @@
       <link>https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html</link>
       <guid isPermaLink="true">https://imloveleejoy-code.github.io/joyleestudio/blog/ten-deterministic-mcps-zero-dollars.html</guid>
       <pubDate>Tue, 22 Dec 2026 08:30:00 -1000</pubDate>
-      <dc:creator>Joy — Joyleestudio</dc:creator>
+      <dc:creator>Joy — MCPlix</dc:creator>
       <category>Build in public</category>
       <description>Ten live MCP servers in two days, 10/10 active on the Official MCP Registry and 10/10 healthy on Glama with TDQS grade A — plus 50-second cold starts, a free tier that caps at five listings, and the paid directories we skipped.</description>
     </item>
@@ -32,7 +32,7 @@
       <link>https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html</link>
       <guid isPermaLink="true">https://imloveleejoy-code.github.io/joyleestudio/blog/posters-vs-agent-seo.html</guid>
       <pubDate>Tue, 22 Dec 2026 08:00:00 -1000</pubDate>
-      <dc:creator>Joy — Joyleestudio</dc:creator>
+      <dc:creator>Joy — MCPlix</dc:creator>
       <category>Agent SEO</category>
       <description>We made three museum-grade receipt posters, then asked whether they could actually bring customers. The answer was to write for the reader without eyes: llms.txt, SKILL.md and .well-known/mcp.json.</description>
     </item>
